@@ -15,16 +15,6 @@ const NavBar = (props: NavBarProps) => {
     const theme = localStorage.getItem("theme");
     return theme === "dark";
   });
-  const [isLargeScreen, setIsLargeScreen] = useState(false);
-
-  useEffect(() => {
-    const handleResize = () => {
-      setIsLargeScreen(window.innerWidth >= 1024); // lg breakpoint
-    };
-    handleResize();
-    window.addEventListener("resize", handleResize);
-    return () => window.removeEventListener("resize", handleResize);
-  }, []);
 
   useEffect(() => {
     if (isDarkMode) {
@@ -69,9 +59,7 @@ const NavBar = (props: NavBarProps) => {
               <li
                 className={`font-bold text-center text-[110%] ${active === "playstore" ? "text-accent" : "text-primary dark:text-[#f4f4f5] hover:text-accent transition-colors duration-300"}`}
               >
-                <Link to="/playstore">
-                  {isLargeScreen ? t("nav.playstore") : "Apps"}
-                </Link>
+                <Link to="/apps">{t("nav.playstore")}</Link>
               </li>
 
               <li

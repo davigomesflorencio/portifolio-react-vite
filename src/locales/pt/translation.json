@@ -3,7 +3,7 @@
         "home": "Home",
         "about": "Sobre",
         "projects": "Projetos",
-        "playstore": "Play Store",
+        "playstore": "Apps",
         "contact": "Contato"
     },
     "homepage": {
@@ -17,7 +17,7 @@
         "academic": "Formação acadêmica",
         "technologies": "Tecnologias",
         "seeProjects": "Ver projetos",
-        "seeApps": "Ver apps na Play Store",
+        "seeApps": "Ver apps publicados",
         "aboutMe": "Sobre mim"
     },
     "about": {
@@ -38,8 +38,8 @@
         "alternative": "Como alternativa, você pode usar o formulário de contato em meu site para entrar em contato. Basta preencher os campos obrigatórios e entrarei em contato o mais breve possível."
     },
     "playstore": {
-        "title": "Meus Apps na Google Play",
-        "description": "Sempre buscando inovar no desenvolvimento mobile, aqui estão meus aplicativos publicados na Google Play Store, com foco especial em Wear OS e ferramentas de IA."
+        "title": "Apps Publicados",
+        "description": "Sempre buscando inovar no desenvolvimento mobile, aqui estão os aplicativos que publiquei para Android, Wear OS, iOS e Desktop, com foco especial em ferramentas de IA e produtividade."
     },
     "footer": {
         "rights": "Todos os direitos reservados."
@@ -58,8 +58,8 @@
             "description": "Principais projetos open source de Davi Gomes Florencio no GitHub: apps Android, Wear OS, Kotlin Multiplatform, Flutter e soluções com IA."
         },
         "playstore": {
-            "title": "Apps publicados na Google Play | Davi Gomes Florencio",
-            "description": "Aplicativos de Davi Gomes Florencio publicados na Google Play Store, com foco em Wear OS, ML Kit e ferramentas de IA."
+            "title": "Apps publicados | Davi Gomes Florencio",
+            "description": "Aplicativos de Davi Gomes Florencio publicados para Android, Wear OS e iOS, com foco em Wear OS, ML Kit e ferramentas de IA."
         },
         "contact": {
             "title": "Contato | Davi Gomes Florencio",
@@ -68,6 +68,10 @@
         "screenshot": {
             "title": "Screenshot Gnix | App de edição de screenshots em KMP",
             "description": "Screenshot Gnix: app multiplataforma para editar e exportar screenshots, feito com Kotlin Multiplatform e Compose Multiplatform."
+        },
+        "screenshotPrivacy": {
+            "title": "Política de Privacidade - Screenshot Gnix | Davi Gomes Florencio",
+            "description": "Política de privacidade do aplicativo Screenshot Gnix para Android, iOS e Desktop."
         },
         "scanner": {
             "title": "Scanner MLKIT | Digitalizador de documentos para Android",

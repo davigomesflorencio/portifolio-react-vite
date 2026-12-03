@@ -5,12 +5,12 @@ import NavBar from "../components/common/navBar";
 import AllApps from "../components/playstore/allApps";
 import Footer from "../components/common/fotter";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
-import { faGooglePlay } from "@fortawesome/free-brands-svg-icons";
+import { faMobileScreen } from "@fortawesome/free-solid-svg-icons";
 import Particles from "../components/common/particles";
 
 const PlayStore = () => {
   const { t } = useTranslation();
-  useSeo(t("seo.playstore.title"), t("seo.playstore.description"), "/playstore");
+  useSeo(t("seo.playstore.title"), t("seo.playstore.description"), "/apps");
   useEffect(() => {
     window.scrollTo(0, 0);
   }, []);
@@ -44,7 +44,7 @@ const PlayStore = () => {
             <div className="flex flex-col items-center text-center gap-4">
               <div className="flex items-center justify-center w-16 h-16 bg-[#fafafa] dark:bg-[#27272a] rounded-full shadow-md mb-2">
                 <FontAwesomeIcon
-                  icon={faGooglePlay}
+                  icon={faMobileScreen}
                   className="text-accent text-3xl"
                 />
               </div>
