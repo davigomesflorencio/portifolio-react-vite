@@ -395,7 +395,7 @@ const Homepage = () => {
                     {t("homepage.seeProjects")} →
                   </Link>
                   <Link
-                    to="/playstore"
+                    to="/apps"
                     className="text-secondary hover:text-accent transition-colors duration-200"
                   >
                     {t("homepage.seeApps")} →

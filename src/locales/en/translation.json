@@ -3,7 +3,7 @@
         "home": "Home",
         "about": "About",
         "projects": "Projects",
-        "playstore": "Play Store",
+        "playstore": "Apps",
         "contact": "Contact"
     },
     "homepage": {
@@ -17,7 +17,7 @@
         "academic": "Academic Background",
         "technologies": "Technologies",
         "seeProjects": "See projects",
-        "seeApps": "See apps on Play Store",
+        "seeApps": "See published apps",
         "aboutMe": "About me"
     },
     "about": {
@@ -38,8 +38,8 @@
         "alternative": "Alternatively, you can use the contact form on my website to get in touch. Just fill in the required fields and I will get back to you as soon as possible."
     },
     "playstore": {
-        "title": "My Apps on Google Play",
-        "description": "Always seeking to innovate in mobile development, here are my apps published on the Google Play Store, with a special focus on Wear OS and AI tools."
+        "title": "Published Apps",
+        "description": "Always seeking to innovate in mobile development, here are the apps I published for Android, Wear OS, iOS and Desktop, with a special focus on AI tools and productivity."
     },
     "footer": {
         "rights": "All rights reserved."
@@ -58,8 +58,8 @@
             "description": "Davi Gomes Florencio main open source projects on GitHub: Android, Wear OS, Kotlin Multiplatform, Flutter apps and AI solutions."
         },
         "playstore": {
-            "title": "Apps on Google Play | Davi Gomes Florencio",
-            "description": "Apps by Davi Gomes Florencio published on the Google Play Store, focused on Wear OS, ML Kit and AI tools."
+            "title": "Published Apps | Davi Gomes Florencio",
+            "description": "Apps by Davi Gomes Florencio published for Android, Wear OS and iOS, focused on Wear OS, ML Kit and AI tools."
         },
         "contact": {
             "title": "Contact | Davi Gomes Florencio",
@@ -68,6 +68,10 @@
         "screenshot": {
             "title": "Screenshot Gnix | Screenshot editing app built with KMP",
             "description": "Screenshot Gnix: cross-platform app to edit and export screenshots, built with Kotlin Multiplatform and Compose Multiplatform."
+        },
+        "screenshotPrivacy": {
+            "title": "Privacy Policy - Screenshot Gnix | Davi Gomes Florencio",
+            "description": "Privacy policy for the Screenshot Gnix app for Android, iOS and Desktop."
         },
         "scanner": {
             "title": "Scanner MLKIT | Document scanner for Android",

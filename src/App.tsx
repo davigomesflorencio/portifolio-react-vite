@@ -15,6 +15,9 @@ const Notfound = lazy(() => import("./pages/404"));
 const Contact = lazy(() => import("./pages/contact"));
 const PlayStore = lazy(() => import("./pages/playstore"));
 const ScreenshotGnix = lazy(() => import("./pages/screenshotgnix"));
+const ScreenshotGnixPrivacy = lazy(
+  () => import("./pages/screenshotgnixPrivacy")
+);
 const ScannerMLKit = lazy(() => import("./pages/scannermlkit"));
 const FaceDetector = lazy(() => import("./pages/facedetector"));
 
@@ -52,8 +55,10 @@ export default function App() {
           <Route path="/about" element={<About />} />
           <Route path="/projects" element={<Projects />} />
           <Route path="/contact" element={<Contact />} />
+          <Route path="/apps" element={<PlayStore />} />
           <Route path="/playstore" element={<PlayStore />} />
           <Route path="/screenshot" element={<ScreenshotGnix />} />
+          <Route path="/screenshot/privacy-policy" element={<ScreenshotGnixPrivacy />} />
           <Route path="/scanner-mlkit" element={<ScannerMLKit />} />
           <Route path="/facedetector-mlkit" element={<FaceDetector />} />
           <Route path="*" element={<Notfound />} />
