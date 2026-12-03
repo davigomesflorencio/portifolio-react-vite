@@ -58,14 +58,7 @@ export default function App() {
           <Route path="/apps" element={<PlayStore />} />
           <Route path="/playstore" element={<PlayStore />} />
           <Route path="/screenshot" element={<ScreenshotGnix />} />
-          <Route
-            path="/screenshot/privacy-policy"
-            element={<ScreenshotGnixPrivacy />}
-          />
-          <Route
-            path="/screenshot/privacidade"
-            element={<ScreenshotGnixPrivacy />}
-          />
+          <Route path="/screenshot/privacy-policy" element={<ScreenshotGnixPrivacy />} />
           <Route path="/scanner-mlkit" element={<ScannerMLKit />} />
           <Route path="/facedetector-mlkit" element={<FaceDetector />} />
           <Route path="*" element={<Notfound />} />
