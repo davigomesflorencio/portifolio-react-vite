@@ -31,6 +31,116 @@ const INFO = {
 
   projects: [
     {
+      title: "example_compose_progressive_blur",
+      description:
+        "App de demonstração do Progressive Blur do Jetpack Compose, aplicado em capas de álbuns de rock.",
+      logo: "https://cdn.jsdelivr.net/npm/programming-languages-logos/src/kotlin/kotlin.png",
+      linkText: "View Project",
+      link: "https://github.com/davigomesflorencio/example_compose_progressive_blur",
+      linkImage: "https://raw.githubusercontent.com/davigomesflorencio/example_compose_progressive_blur/master/assets/rock.png",
+    },
+    {
+      title: "sudokupower",
+      description:
+        "Sudoku com poderes e muitas animações, para Android (Jetpack Compose) e iOS (SwiftUI), com regras, banco e rede compartilhados em Kotlin Multiplatform.",
+      logo: "https://cdn.jsdelivr.net/npm/programming-languages-logos/src/kotlin/kotlin.png",
+      linkText: "Repositório privado",
+      link: "https://github.com/davigomesflorencio/sudokupower",
+      linkImage: "/projects/sudokupower.webp",
+      private: true,
+    },
+    {
+      title: "wear_gnix_ia_gemma",
+      description:
+        "Assistente de IA para Wear OS que roda um modelo Gemma direto no relógio, sem internet. Pergunte por voz ou teclado e mantenha o histórico de conversas.",
+      logo: "https://cdn.jsdelivr.net/npm/programming-languages-logos/src/kotlin/kotlin.png",
+      linkText: "View Project",
+      link: "https://github.com/davigomesflorencio/wear_gnix_ia_gemma",
+      linkImage: "https://raw.githubusercontent.com/davigomesflorencio/wear_gnix_ia_gemma/master/docs/screenshots/chat.png",
+    },
+    {
+      title: "chat-gemma",
+      description:
+        "Aplicativo Android nativo de chat com um modelo Gemma rodando 100% on-device, sem depender de servidor, com Kotlin e Jetpack Compose.",
+      logo: "https://cdn.jsdelivr.net/npm/programming-languages-logos/src/kotlin/kotlin.png",
+      linkText: "View Project",
+      link: "https://github.com/davigomesflorencio/chat-gemma",
+      linkImage: "https://raw.githubusercontent.com/davigomesflorencio/chat-gemma/master/screenshots/image.png",
+    },
+    {
+      title: "gnix_count_vehicle",
+      description:
+        "App Android que usa a câmera traseira para detectar e contar motos e carros em tempo real, totalmente on-device, com contagem por linha virtual.",
+      logo: "https://cdn.jsdelivr.net/npm/programming-languages-logos/src/kotlin/kotlin.png",
+      linkText: "View Project",
+      link: "https://github.com/davigomesflorencio/gnix_count_vehicle",
+      linkImage: "https://raw.githubusercontent.com/davigomesflorencio/gnix_count_vehicle/master/screenshots/photo.jpg",
+    },
+    {
+      title: "watchcodekotlin",
+      description:
+        "Watch face para Wear OS que exibe hora, data, bateria e passos no visual de um trecho de código.",
+      logo: "https://cdn.jsdelivr.net/npm/programming-languages-logos/src/kotlin/kotlin.png",
+      linkText: "View Project",
+      link: "https://github.com/davigomesflorencio/watchcodekotlin",
+      linkImage: "/playstore/watchcode-kotlin.webp",
+    },
+    {
+      title: "gnix-wishlist",
+      description:
+        "Aplicativo iOS nativo para gerenciamento de listas de desejos, com persistência e interface elegante em SwiftUI.",
+      logo: "/mobile/swift.webp",
+      linkText: "View Project",
+      link: "https://github.com/davigomesflorencio/gnix-wishlist",
+      linkImage: "https://raw.githubusercontent.com/davigomesflorencio/gnix-wishlist/main/screenshots/1.png",
+    },
+    {
+      title: "gnix-hiya",
+      description:
+        "Aplicação SwiftUI que demonstra o Apple Intelligence com LLMs on-device via framework FoundationModels.",
+      logo: "/mobile/swift.webp",
+      linkText: "View Project",
+      link: "https://github.com/davigomesflorencio/gnix-hiya",
+      linkImage: "https://raw.githubusercontent.com/davigomesflorencio/gnix-hiya/main/screenshots/1.jpeg",
+    },
+    {
+      title: "number_grundy_improper_in_cactus",
+      description:
+        "Implementação em Julia do número de Grundy k-impróprio Γ_k(G) em cactos, com foco em k = 1.",
+      logo: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/julia/julia-original.svg",
+      linkText: "View Project",
+      link: "https://github.com/davigomesflorencio/number_grundy_improper_in_cactus",
+      linkImage: "",
+    },
+    {
+      title: "tcc_number_grundy_migration_python_to_julia",
+      description:
+        "Migração para Julia dos algoritmos do TCC sobre o Problema do Número de Grundy (PD, Branch and Bound e formulações PLI com JuMP).",
+      logo: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/julia/julia-original.svg",
+      linkText: "View Project",
+      link: "https://github.com/davigomesflorencio/tcc_number_grundy_migration_python_to_julia",
+      linkImage: "",
+    },
+    {
+      title: "number_grundy_improper_in_three",
+      description:
+        "Implementação em Julia do número de Grundy k-impróprio Γ_k(G), o maior número de cores da heurística gulosa k-imprópria considerando todas as ordens de vértices.",
+      logo: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/julia/julia-original.svg",
+      linkText: "Repositório privado",
+      link: "https://github.com/davigomesflorencio/number_grundy_improper_in_three",
+      linkImage: "",
+      private: true,
+    },
+    {
+      title: "desafio-tecnico-code-con",
+      description:
+        "Desafio técnico de performance e análise de dados via API, desenvolvido em Python.",
+      logo: "https://cdn.jsdelivr.net/npm/programming-languages-logos/src/python/python.png",
+      linkText: "View Project",
+      link: "https://github.com/davigomesflorencio/desafio-tecnico-code-con",
+      linkImage: "",
+    },
+    {
       title: "curso_aws_clf02_udemy",
       description:
         "ste repositório contém resumos detalhados para a certificação AWS Certified Cloud Practitioner (CLF-C02), baseados no conteúdo oficial e nas melhores práticas da AWS.",
@@ -513,6 +623,44 @@ const INFO = {
       title: "Suporte Técnico",
       duration: "Jul 2016 - Jan 2017",
       logo: "/logos/ifce.webp",
+    },
+  ],
+  worked: [
+    {
+      title: "Casas Bahia",
+      description:
+        "App de e-commerce multi-marca das Casas Bahia, em base híbrida de alta criticidade. Atuo na squad CoreApps (FCamara) na modernização com Coroutines/Flow, Jetpack Compose, multi-módulo e API 37.",
+      logo: "/playstore/casasbahia.webp",
+      linkText: "Ver na Play Store",
+      link: "https://play.google.com/store/apps/details?id=com.novapontocom.casasbahia",
+      metrics: "Android | FCamara",
+    },
+    {
+      title: "Ponto Frio",
+      description:
+        "App de e-commerce do Ponto Frio, da mesma base multi-marca do app Casas Bahia, com foco em performance, segurança (mTLS/certificate pinning) e qualidade de código.",
+      logo: "/playstore/pontofrio.webp",
+      linkText: "Ver na Play Store",
+      link: "https://play.google.com/store/apps/details?id=com.sonyericsson.pontofrio",
+      metrics: "Android | FCamara",
+    },
+    {
+      title: "Extra",
+      description:
+        "App de e-commerce do Extra, da mesma base multi-marca do app Casas Bahia, com foco em performance, segurança (mTLS/certificate pinning) e qualidade de código.",
+      logo: "/playstore/extra.webp",
+      linkText: "Ver na Play Store",
+      link: "https://play.google.com/store/apps/details?id=com.novapontocom.extra",
+      metrics: "Android | FCamara",
+    },
+    {
+      title: "Samsung AI4Wellness",
+      description:
+        "Apps nativos para Android e Samsung Galaxy Watch com Kotlin, Jetpack Compose e KMP, coletando métricas fisiológicas com Samsung Health Sensor SDK. 90% de cobertura de testes, em uso contínuo em pesquisas ativas.",
+      logo: "/ic_samsung_health.webp",
+      linkText: "Saiba mais",
+      link: "https://developer.samsung.com/health/sensor",
+      metrics: "Wear OS | Insight Data Science Lab",
     },
   ],
   playstore: [

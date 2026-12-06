@@ -27,7 +27,8 @@
         "intro_mobile": "Sou Desenvolvedor Mobile Pleno com 5+ anos de experiência, focado em Android nativo, wearables, iOS e multiplataforma, especializado em Kotlin, Jetpack Compose, Kotlin Multiplatform, Java e Flutter.",
         "experience_android": "Atuo hoje na squad CoreApps do app de e-commerce multi-marca das Casas Bahia (via FCamara), modernizando uma base híbrida de alta criticidade: migração de RxJava para Coroutines/Flow (+500 arquivos), interoperabilidade entre XML e Jetpack Compose, reestruturação multi-módulo com SOLID e Clean Code (remoção de +40 mil linhas legadas), migração para o Android API 37 e atualização de certificate pinning e mTLS. Reduzi em 60% o tempo de build dos testes unitários, em 30% o tamanho do APK de produção (R8/ProGuard) e em 20% o tempo de build de release, atualizei a documentação do projeto e introduzi IA na revisão de código com GitHub Agentic Workflows. Antes, no projeto Samsung AI4Wellness, criei apps nativos para Android e Samsung Galaxy Watch com Kotlin, Jetpack Compose, KMP, Samsung Health Sensor SDK e 90% de cobertura de testes, hoje em uso contínuo em pesquisas ativas.",
         "experience_backend": "Complemento minha atuação no mobile com Back-End em Java Spring Boot, WebFlux, Scala e Python, criando APIs REST e microsserviços com Apache Kafka, Docker e Kubernetes, além de CI/CD com GitHub Actions, Azure Pipelines e Harness.",
-        "experience_data": "Também trabalho com análise de sinais fisiológicos com NeuroKit, Teoria dos Grafos e uso de agentes de IA para acelerar refatorações, análise de dependências e documentação."
+        "experience_data": "Também trabalho com análise de sinais fisiológicos com NeuroKit, Teoria dos Grafos e uso de agentes de IA para acelerar refatorações, análise de dependências e documentação.",
+        "experience_career": "Antes do mobile, passei por back-end na SSPDS do Ceará (Scala, Spring Boot, Kafka, Docker e Kubernetes), full stack na Nex2Me (React, TypeScript e Node.js) e Flutter no NPI da UFC Quixadá. Na UFC fui monitor de Projeto e Análise de Algoritmos e publiquei artigos nos Encontros Universitários. Hoje priorizo qualidade e segurança: +80% de cobertura de testes, mTLS, certificate pinning e metodologias ágeis (Scrum/Kanban)."
     },
     "projects": {
         "title": "Principais projetos do meu GitHub:"
@@ -39,6 +40,8 @@
     },
     "playstore": {
         "title": "Apps Publicados",
+        "published": "Apps que publiquei",
+        "worked": "Apps em que atuei",
         "description": "Sempre buscando inovar no desenvolvimento mobile, aqui estão os aplicativos que publiquei para Android, Wear OS, iOS e Desktop, com foco especial em ferramentas de IA e produtividade."
     },
     "footer": {
