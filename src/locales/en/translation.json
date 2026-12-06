@@ -27,7 +27,8 @@
         "intro_mobile": "I am a Mid-level Mobile Developer with 5+ years of experience, focused on native Android, wearables, iOS and cross-platform, specialized in Kotlin, Jetpack Compose, Kotlin Multiplatform, Java and Flutter.",
         "experience_android": "I currently work on the CoreApps squad of the Casas Bahia multi-brand e-commerce app (via FCamara), modernizing a mission-critical hybrid codebase: RxJava to Coroutines/Flow migration (+500 files), XML and Jetpack Compose interoperability, multi-module restructuring with SOLID and Clean Code (+40k legacy lines removed), migration to Android API 37, and certificate pinning and mTLS updates. I cut unit test build time by 60%, production APK size by 30% (R8/ProGuard) and release build time by 20%, updated the project documentation, and introduced AI into code review with GitHub Agentic Workflows. Before that, on the Samsung AI4Wellness project, I built native apps for Android and Samsung Galaxy Watch with Kotlin, Jetpack Compose, KMP, the Samsung Health Sensor SDK and 90% test coverage, now in continuous use in active research.",
         "experience_backend": "I complement my mobile work with Back-End in Java Spring Boot, WebFlux, Scala and Python, building REST APIs and microservices with Apache Kafka, Docker and Kubernetes, plus CI/CD with GitHub Actions, Azure Pipelines and Harness.",
-        "experience_data": "I also work with physiological signal analysis using NeuroKit, Graph Theory, and AI agents to speed up refactoring, dependency analysis and documentation."
+        "experience_data": "I also work with physiological signal analysis using NeuroKit, Graph Theory, and AI agents to speed up refactoring, dependency analysis and documentation.",
+        "experience_career": "Before mobile, I worked on back-end at SSPDS Ceará (Scala, Spring Boot, Kafka, Docker and Kubernetes), full stack at Nex2Me (React, TypeScript and Node.js) and Flutter at NPI UFC Quixadá. At UFC I was a teaching assistant for Algorithm Design and Analysis and published papers at the university's Encontros Universitários. Today I prioritize quality and security: 80%+ test coverage, mTLS, certificate pinning and agile methodologies (Scrum/Kanban)."
     },
     "projects": {
         "title": "Main projects on my GitHub:"
@@ -39,6 +40,8 @@
     },
     "playstore": {
         "title": "Published Apps",
+        "published": "Apps I published",
+        "worked": "Apps I worked on",
         "description": "Always seeking to innovate in mobile development, here are the apps I published for Android, Wear OS, iOS and Desktop, with a special focus on AI tools and productivity."
     },
     "footer": {

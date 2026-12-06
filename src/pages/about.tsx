@@ -89,6 +89,9 @@ const About = () => {
                   <br />
                   {t("about.experience_data")}
                   <AnalistStack />
+                  <br />
+                  <br />
+                  {t("about.experience_career")}
                 </div>
               </div>
             </div>

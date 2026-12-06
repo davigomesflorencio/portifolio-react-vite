@@ -2,6 +2,7 @@ import React, { useEffect } from "react";
 import { useTranslation } from "react-i18next";
 import useSeo from "../components/common/useSeo";
 import NavBar from "../components/common/navBar";
+import INFO from "../data/user";
 import AllApps from "../components/playstore/allApps";
 import Footer from "../components/common/fotter";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
@@ -54,9 +55,15 @@ const PlayStore = () => {
               </div>
             </div>
 
-            <div className="pt-10">
-              <AllApps />
-            </div>
+            <h2 className="title w-full! text-center pt-10">
+              {t("playstore.published")}
+            </h2>
+            <AllApps apps={INFO.playstore} />
+
+            <h2 className="title w-full! text-center pt-6">
+              {t("playstore.worked")}
+            </h2>
+            <AllApps apps={INFO.worked} />
           </div>
           <div className="page-footer">
             <Footer />

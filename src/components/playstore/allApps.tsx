@@ -1,12 +1,13 @@
-import INFO from "../../data/user";
 import AppCard from "./appCard";
 
-const AllApps = () => {
+type App = React.ComponentProps<typeof AppCard>;
+
+const AllApps = ({ apps }: { apps: App[] }) => {
   return (
     <div className="flex flex-wrap items-stretch py-[30px] -mx-[10px]">
-      {INFO.playstore.map((app, index) => (
+      {apps.map((app, index) => (
         <div
-          className="w-full sm:w-1/2 md:w-1/3 box-border p-[10px] overflow-hidden"
+          className="w-full sm:w-1/2 md:w-1/3 box-border p-[10px]"
           key={index}
         >
           <AppCard
