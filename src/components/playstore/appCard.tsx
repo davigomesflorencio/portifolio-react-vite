@@ -22,7 +22,7 @@ const AppCard: React.FC<AppCardProps> = (props) => {
     props;
 
   return (
-    <div className="h-full rounded-[20px] shadow-md transition-all duration-200 ease-in-out hover:bg-[#fafafa] dark:hover:bg-[#1a1a1a] hover:shadow-xl border-2 dark:border-white">
+    <div className="h-full rounded-[20px] shadow-[0_8px_30px_rgba(0,0,0,0.15)] dark:shadow-[0_8px_30px_rgba(255,255,255,0.12)] transition-all duration-200 ease-in-out hover:scale-105 hover:shadow-[0_14px_40px_rgba(0,0,0,0.25)] dark:hover:shadow-[0_14px_40px_rgba(255,255,255,0.2)]">
       <div className="flex flex-col h-full p-8">
         <div className="flex justify-center mx-auto w-24 h-24 mb-6">
           <img
@@ -36,10 +36,10 @@ const AppCard: React.FC<AppCardProps> = (props) => {
           />
         </div>
         <div className="flex flex-col gap-3 flex-1">
-          <div className="text-primary dark:text-[#f4f4f5] font-bold text-[1.2rem]">
+          <div className="text-primary dark:text-[#f4f4f5] font-bold text-[1.2rem] [overflow-wrap:anywhere]">
             {title}
           </div>
-          <div className="text-secondary dark:text-tertiary text-[0.9rem] leading-relaxed">
+          <div className="text-secondary dark:text-tertiary text-[0.9rem] leading-relaxed [overflow-wrap:anywhere]">
             {description}
           </div>
 
