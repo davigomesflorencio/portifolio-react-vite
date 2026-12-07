@@ -11,8 +11,8 @@ interface AppCardProps {
   logo: string;
   title: string;
   description: string;
-  linkText: string;
-  link: string;
+  linkText?: string;
+  link?: string;
   metrics?: string;
   detailsLink?: string;
 }
@@ -56,18 +56,20 @@ const AppCard: React.FC<AppCardProps> = (props) => {
           )}
 
           <div className="flex flex-wrap items-center gap-4 mt-4">
-            <a
-              href={link}
-              target="_blank"
-              rel="noreferrer"
-              className="flex items-center gap-2 text-primary dark:text-[#f4f4f5] font-bold text-[0.8rem] group"
-            >
-              {linkText}
-              <FontAwesomeIcon
-                icon={faExternalLinkAlt}
-                className="text-[0.7rem] group-hover:translate-x-1 group-hover:-translate-y-1 transition-transform"
-              />
-            </a>
+            {link && (
+              <a
+                href={link}
+                target="_blank"
+                rel="noreferrer"
+                className="flex items-center gap-2 text-primary dark:text-[#f4f4f5] font-bold text-[0.8rem] group"
+              >
+                {linkText}
+                <FontAwesomeIcon
+                  icon={faExternalLinkAlt}
+                  className="text-[0.7rem] group-hover:translate-x-1 group-hover:-translate-y-1 transition-transform"
+                />
+              </a>
+            )}
 
             {detailsLink && (
               <Link
