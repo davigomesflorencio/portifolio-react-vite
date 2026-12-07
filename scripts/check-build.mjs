@@ -92,6 +92,13 @@ for (const route of sitemapRoutes) {
   if (!appRoutes.includes(route)) fail(`${route} está no sitemap.xml mas não existe no App.tsx`);
 }
 
+// Rota com o mesmo nome de uma pasta em dist/ precisa de index.html, senão o nginx responde 403
+for (const route of appRoutes) {
+  const dir = path.join("dist", route);
+  if (route !== "/" && existsSync(dir) && !existsSync(path.join(dir, "index.html")))
+    fail(`a pasta dist${route} esconde a rota ${route} (403 no nginx): falta index.html`);
+}
+
 // 6. Imagens locais citadas no código existem em public/
 section("Imagens locais");
 const sources = [...walk("src", (f) => /\.(tsx?|css)$/.test(f)), "index.html"];
