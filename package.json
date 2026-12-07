@@ -11,7 +11,7 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "tsc -b && vite build && cp dist/index.html dist/sudokupower/index.html",
+    "build": "tsc -b && vite build && for r in projects playstore sudokupower; do cp dist/index.html dist/$r/; done",
     "lint": "eslint . --max-warnings 0",
     "preview": "vite preview",
     "check": "node scripts/check-build.mjs",
