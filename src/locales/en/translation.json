@@ -76,6 +76,14 @@
             "title": "Privacy Policy - Screenshot Gnix | Davi Gomes Florencio",
             "description": "Privacy policy for the Screenshot Gnix app for Android, iOS and Desktop."
         },
+        "sudoku": {
+            "title": "Sudoku Powers | Sudoku with powers for Android and iOS",
+            "description": "Sudoku Powers: sudoku with powers, five levels and statistics, for Android and iOS."
+        },
+        "sudokuPrivacy": {
+            "title": "Privacy Policy - Sudoku Powers",
+            "description": "Privacy policy of the Sudoku Powers game for Android and iOS."
+        },
         "scanner": {
             "title": "Scanner MLKIT | Document scanner for Android",
             "description": "Scanner MLKIT: Android app to scan, enhance and export documents as PDF using the Google ML Kit Document Scanner."

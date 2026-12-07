@@ -665,6 +665,14 @@ const INFO = {
   ],
   playstore: [
     {
+      title: "Sudoku Powers",
+      description:
+        "Sudoku com poderes e muitas animações, para Android e iOS, com regras e banco compartilhados em Kotlin Multiplatform.",
+      logo: "/sudokupower/icon.webp",
+      metrics: "KMP | Compose | SwiftUI",
+      detailsLink: "/sudokupower",
+    },
+    {
       title: "Acordaí",
       description:
         "Despertador inteligente e minimalista projetado especificamente para dispositivos Wear OS, garantindo que você nunca perca seus compromissos diretamente do seu pulso.",

@@ -1,0 +1,80 @@
+import React, { useEffect } from "react";
+import { Link } from "react-router-dom";
+import { useTranslation } from "react-i18next";
+import NavBar from "./navBar";
+import Footer from "./fotter";
+import type { PrivacySection } from "../../data/screenshotPrivacyPolicy";
+
+interface PrivacyPageProps {
+  appName: string;
+  backTo: string;
+  sections: PrivacySection[];
+  lastUpdated: { pt: string; en: string };
+  summary: { pt: string; en: string };
+}
+
+const PrivacyPage = ({
+  appName,
+  backTo,
+  sections,
+  lastUpdated,
+  summary,
+}: PrivacyPageProps) => {
+  const { i18n } = useTranslation();
+  const isEn = i18n.language.startsWith("en");
+
+  useEffect(() => {
+    window.scrollTo(0, 0);
+  }, []);
+
+  return (
+    <React.Fragment>
+      <div className="page-content">
+        <NavBar active="" />
+        <div className="content-wrapper">
+          <div className="pt-[120px] mb-10">
+            <div className="max-w-3xl mx-auto">
+              <Link
+                to={backTo}
+                className="inline-flex items-center gap-2 text-sm font-medium text-cyan-600 dark:text-cyan-400 hover:underline mb-6"
+              >
+                ← {isEn ? `Back to ${appName}` : `Voltar para ${appName}`}
+              </Link>
+
+              <h1 className="title w-full! mb-2">
+                {isEn ? "Privacy Policy" : "Política de Privacidade"} — {appName}
+              </h1>
+              <p className="subtitle mb-8">
+                {isEn ? lastUpdated.en : lastUpdated.pt}
+              </p>
+
+              <div className="space-y-6">
+                {sections.map((section) => (
+                  <div
+                    key={section.title}
+                    className="p-6 rounded-xl bg-[#fafafa] dark:bg-[#27272a] border border-gray-200 dark:border-zinc-700"
+                  >
+                    <h2 className="font-bold text-lg mb-3">{section.title}</h2>
+                    <div className="text-sm text-gray-700 dark:text-zinc-300 leading-relaxed">
+                      {section.content}
+                    </div>
+                  </div>
+                ))}
+
+                <div className="p-5 rounded-xl border border-cyan-300 dark:border-cyan-700 bg-cyan-50 dark:bg-cyan-900/20 text-center text-sm text-cyan-800 dark:text-cyan-200 italic">
+                  {isEn ? summary.en : summary.pt}
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div className="page-footer">
+            <Footer />
+          </div>
+        </div>
+      </div>
+    </React.Fragment>
+  );
+};
+
+export default PrivacyPage;
