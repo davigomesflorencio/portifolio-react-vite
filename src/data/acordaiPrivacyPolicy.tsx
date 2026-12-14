@@ -32,7 +32,7 @@ const sectionsPt: PrivacySection[] = [
     content: (
       <ul className="list-disc pl-5 space-y-1">
         <li>Alarmes exatos, serviço em primeiro plano e início após reiniciar: tocar na hora certa, mesmo depois de o relógio reiniciar.</li>
-        <li>Notificações e vibração: avisar quando um alarme toca.</li>
+        <li>Notificações, alerta em tela cheia e vibração: avisar quando um alarme toca.</li>
         <li>Arquivos de áudio: tocar o som que você escolher. Nenhum arquivo de áudio é copiado ou enviado.</li>
         <li>Estado da rede: incluída pela biblioteca do Android que executa tarefas em segundo plano. Ela não dá acesso à internet.</li>
       </ul>
@@ -89,7 +89,7 @@ const sectionsEn: PrivacySection[] = [
     content: (
       <ul className="list-disc pl-5 space-y-1">
         <li>Exact alarms, foreground service and start after reboot: ring at the right time, even after the watch restarts.</li>
-        <li>Notifications and vibration: alert you when an alarm rings.</li>
+        <li>Notifications, full-screen alerts and vibration: alert you when an alarm rings.</li>
         <li>Audio files: play the ringtone you choose. No audio file is copied or sent.</li>
         <li>Network state: added by the Android library that runs tasks in the background. It does not give internet access.</li>
       </ul>
