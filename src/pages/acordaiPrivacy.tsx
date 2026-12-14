@@ -1,0 +1,29 @@
+import { useTranslation } from "react-i18next";
+import useSeo from "../components/common/useSeo";
+import PrivacyPage from "../components/common/privacyPage";
+import {
+  getPrivacyPolicySections,
+  PRIVACY_POLICY_LAST_UPDATED,
+  PRIVACY_POLICY_SUMMARY,
+} from "../data/acordaiPrivacyPolicy";
+
+const AcordaiPrivacy = () => {
+  const { t, i18n } = useTranslation();
+  useSeo(
+    t("seo.acordaiPrivacy.title"),
+    t("seo.acordaiPrivacy.description"),
+    "/acordai/privacy-policy"
+  );
+
+  return (
+    <PrivacyPage
+      appName="Acordaí"
+      backTo="/apps"
+      sections={getPrivacyPolicySections(i18n.language)}
+      lastUpdated={PRIVACY_POLICY_LAST_UPDATED}
+      summary={PRIVACY_POLICY_SUMMARY}
+    />
+  );
+};
+
+export default AcordaiPrivacy;

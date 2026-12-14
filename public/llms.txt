@@ -20,6 +20,7 @@ Portfólio pessoal de Davi Gomes Florencio, graduado em Ciência da Computação
 - [Política de Privacidade — Screenshot Gnix](https://davigomesflorencio.com.br/screenshot/privacy-policy): política de privacidade do aplicativo Screenshot Gnix para Android, iOS e Desktop
 - [Sudoku Powers](https://davigomesflorencio.com.br/sudokupower): sudoku com poderes para Android e iOS, feito com Kotlin Multiplatform
 - [Política de Privacidade — Sudoku Powers](https://davigomesflorencio.com.br/sudokupower/privacy-policy): política de privacidade do jogo Sudoku Powers
+- [Política de Privacidade — Acordaí](https://davigomesflorencio.com.br/acordai/privacy-policy): política de privacidade do Acordaí, despertador para Wear OS
 - [Scanner MLKIT](https://davigomesflorencio.com.br/scanner-mlkit): app Android para digitalizar documentos e exportar em PDF com o Google ML Kit Document Scanner
 - [Face Detector DF MLKit](https://davigomesflorencio.com.br/facedetector-mlkit): app Android de detecção facial em tempo real com Google ML Kit, processado no próprio dispositivo
 
