@@ -15,12 +15,15 @@ const features = [
 ];
 
 const screens = [
-  ["/acordai/1.webp", "Lista de alarmes do Acordaí no relógio"],
-  ["/acordai/2.webp", "Escolha da hora do alarme"],
-  ["/acordai/3.webp", "Dias de repetição de um alarme"],
-  ["/acordai/4.webp", "Opções de som, vibração e soneca"],
-  ["/acordai/5.webp", "Seleção dos dias da semana"],
-  ["/acordai/6.webp", "Escolha do toque do alarme"],
+  ["/acordai/1.webp", "Alarme tocando, com os botões de soneca e parar"],
+  ["/acordai/2.webp", "Lista de alarmes do Acordaí no relógio"],
+  ["/acordai/3.webp", "Tela inicial do Acordaí"],
+  ["/acordai/4.webp", "Escolha da hora do alarme"],
+  ["/acordai/5.webp", "Opções de repetição e som do alarme"],
+  ["/acordai/6.webp", "Seleção dos dias da semana"],
+  ["/acordai/7.webp", "Escolha do toque do alarme"],
+  ["/acordai/8.webp", "Opções de vibração e soneca"],
+  ["/acordai/9.webp", "Tela de configurações do Acordaí"],
 ];
 
 const Acordai = () => {
@@ -68,7 +71,7 @@ const Acordai = () => {
               src="/acordai/banner.webp"
               alt="Banner do Acordaí: despertador para Wear OS"
               width={1600}
-              height={640}
+              height={800}
               className="w-full h-auto rounded-2xl shadow-lg"
             />
           </div>
