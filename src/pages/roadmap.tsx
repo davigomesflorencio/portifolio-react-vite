@@ -18,7 +18,7 @@ const Roadmap = () => {
       <div className="page-content">
         <NavBar active="roadmap" />
         <div className="content-wrapper">
-          <div className="flex flex-col pt-[120px] max-sm:pt-[60px]">
+          <div className="flex flex-col pt-[120px]">
             <h1 className="title !w-full text-center">{t("roadmap.title")}</h1>
             <p className="subtitle !w-full text-center dark:text-[#f4f4f5]">
               {t("roadmap.subtitle")}

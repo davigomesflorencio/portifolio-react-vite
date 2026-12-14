@@ -38,9 +38,9 @@ const NavBar = (props: NavBarProps) => {
   return (
     <React.Fragment>
       <div className="flex justify-center items-center m-0">
-        <nav className="flex justify-center items-center fixed top-[3vh] z-[999] max-sm:left-[10%] max-sm:w-[80%] max-sm:text-[80%]">
-          <div className="flex items-center bg-white dark:bg-[#27272a] shadow-[0px_2px_10px_rgba(0,0,0,0.1)] rounded-[40px] px-2 transition-colors duration-300">
-            <ul className="flex justify-between items-center list-none ml-[16px] mr-[20px] my-[10px] lg:gap-6 gap-2">
+        <nav className="flex justify-center items-center fixed top-[3vh] z-[999] max-sm:inset-x-2 max-sm:text-[80%]">
+          <div className="flex items-center bg-white dark:bg-[#27272a] shadow-[0px_2px_10px_rgba(0,0,0,0.1)] rounded-[40px] max-sm:rounded-3xl px-2 transition-colors duration-300">
+            <ul className="flex justify-between items-center list-none ml-[16px] mr-[20px] max-sm:mx-2 my-[10px] lg:gap-6 gap-2 max-sm:flex-wrap max-sm:justify-center max-sm:gap-x-3 max-sm:gap-y-1">
               <li
                 className={`font-bold text-[110%] ${active === "home" ? "text-accent" : "text-primary dark:text-[#f4f4f5] hover:text-accent transition-colors duration-300"}`}
               >

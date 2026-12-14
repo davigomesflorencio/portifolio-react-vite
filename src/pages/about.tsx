@@ -47,7 +47,7 @@ const About = () => {
         </div>
         <NavBar active="about" />
         <div className="content-wrapper">
-          <div className="flex flex-col h-full m-0 pt-[120px] max-sm:pt-[60px] ">
+          <div className="flex flex-col h-full m-0 pt-[120px] ">
             <div className="flex flex-col lg:flex-row">
               <div className="lg:w-full">
                 <h1 className="title !w-full text-center">
