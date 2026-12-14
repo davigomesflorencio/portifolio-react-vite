@@ -695,6 +695,7 @@ const INFO = {
       linkText: "Ver na Play Store",
       link: "https://play.google.com/store/apps/details?id=davi.android.alarmapp",
       metrics: "Wear OS | +100 Downloads",
+      detailsLink: "/acordai",
     },
     {
       title: "WatchCode Kotlin",

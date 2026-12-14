@@ -47,6 +47,7 @@ As animações (fade, texto em gradiente, card inclinado) são feitas com CSS e 
 | `/apps` (ou `/playstore`) | Apps publicados |
 | `/sudokupower` | Sudoku Powers |
 | `/sudokupower/privacy-policy` | Política de privacidade do Sudoku Powers |
+| `/acordai` | Acordaí |
 | `/acordai/privacy-policy` | Política de privacidade do Acordaí |
 | `/screenshot` | Screenshot Gnix |
 | `/screenshot/privacy-policy` | Política de privacidade do Screenshot Gnix |

@@ -18,7 +18,7 @@ const AcordaiPrivacy = () => {
   return (
     <PrivacyPage
       appName="Acordaí"
-      backTo="/apps"
+      backTo="/acordai"
       sections={getPrivacyPolicySections(i18n.language)}
       lastUpdated={PRIVACY_POLICY_LAST_UPDATED}
       summary={PRIVACY_POLICY_SUMMARY}
