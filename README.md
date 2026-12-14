@@ -1,12 +1,22 @@
 <div>
-<img src="assets/1.gif" alt="Demonstração do portfólio" style="width:auto;"/>
+<img src="assets/1.gif" alt="Demonstração do portfólio: home, roadmap, projetos e apps, nos temas claro e escuro"/>
 </div>
 
 # Portfólio - Davi Gomes Florencio
 
-Portfólio pessoal de **Davi Gomes Florencio**, desenvolvedor mobile (Android, Kotlin, Jetpack Compose, Flutter e Wear OS). Reúne experiência profissional, formação, projetos open source e os apps publicados na Google Play.
+Portfólio pessoal de **Davi Gomes Florencio**, desenvolvedor mobile (Android, Kotlin, Jetpack Compose, Flutter e Wear OS). Reúne experiência profissional, formação, projetos open source, apps publicados e um roadmap de estudos mobile. Em português e inglês, com tema claro e escuro.
 
 🌐 **https://davigomesflorencio.com.br**
+
+---
+
+## 📸 Prints
+
+| Claro | Escuro |
+|---|---|
+| ![Home no tema claro](assets/print-home.webp) | ![Home no tema escuro](assets/print-home-dark.webp) |
+| ![Roadmap Mobile: Android e iOS](assets/print-roadmap.webp) | ![Projetos do GitHub](assets/print-projects-dark.webp) |
+| ![Apps publicados](assets/print-apps.webp) | ![Página do Sudoku Powers](assets/print-sudoku-dark.webp) |
 
 ---
 
@@ -17,7 +27,6 @@ Portfólio pessoal de **Davi Gomes Florencio**, desenvolvedor mobile (Android, K
 - **[Tailwind CSS v4](https://tailwindcss.com/)**: configuração _CSS-first_ em `src/index.css`
 - **[React Router v6](https://reactrouter.com/)**: SPA com cada página carregada sob demanda (`React.lazy`)
 - **[i18next](https://www.i18next.com/)**: português e inglês, com detecção automática do idioma
-- **[Leaflet](https://leafletjs.com/)**: mapa da página Sobre
 - **[EmailJS](https://www.emailjs.com/)**: formulário de contato
 - **[OGL](https://github.com/oframe/ogl)**: fundo de partículas em WebGL
 - **[FontAwesome](https://fontawesome.com/)**: ícones
@@ -31,11 +40,15 @@ As animações (fade, texto em gradiente, card inclinado) são feitas com CSS e 
 
 | Rota | Página |
 |---|---|
-| `/` | Home: apresentação, tecnologias, experiências e formação |
-| `/about` | Sobre: trajetória, mapa e stacks |
+| `/` | Home: apresentação, apps em que atuei, tecnologias e experiências |
+| `/about` | Sobre: trajetória, stacks, formação e certificados |
 | `/projects` | Projetos do GitHub |
-| `/playstore` | Apps publicados na Google Play |
-| `/screenshot` | Screenshot Gnix (app + política de privacidade) |
+| `/roadmap` | Roadmap de estudos mobile: Android e iOS, do básico ao avançado |
+| `/apps` (ou `/playstore`) | Apps publicados |
+| `/sudokupower` | Sudoku Powers |
+| `/sudokupower/privacy-policy` | Política de privacidade do Sudoku Powers |
+| `/screenshot` | Screenshot Gnix |
+| `/screenshot/privacy-policy` | Política de privacidade do Screenshot Gnix |
 | `/scanner-mlkit` | Scanner MLKIT (app + política de privacidade) |
 | `/facedetector-mlkit` | Face Detector DF MLKit (app + política de privacidade) |
 | `/contact` | Contato |
@@ -63,7 +76,7 @@ VITE_EMAILJS_TEMPLATE_ID=...
 VITE_EMAILJS_PUBLIC_KEY=...
 ```
 
-Sem essas variáveis o site funciona normalmente; só o envio do formulário falha.
+Sem essas variáveis o site funciona normalmente; só o envio do formulário falha. Os templates de e-mail e a configuração do painel estão em [`emailjs/`](emailjs/README.md).
 
 ### Scripts
 
@@ -85,6 +98,8 @@ Sem essas variáveis o site funciona normalmente; só o envio do formulário fal
 ├── .github/workflows/
 │   ├── pr-checks.yml           # build + checagens em cada PR
 │   └── deploy-vite-react.yml   # deploy no push para a main
+├── assets/                     # GIF e prints deste README
+├── emailjs/                    # templates de e-mail do formulário de contato
 ├── fonts/                      # Cal Sans (WOFF2)
 ├── public/                     # imagens (WebP), robots.txt, sitemap.xml, llms.txt, currículo
 ├── scripts/
@@ -92,7 +107,7 @@ Sem essas variáveis o site funciona normalmente; só o envio do formulário fal
 │   └── optimize-images.mjs     # conversão de imagens para WebP
 ├── src/
 │   ├── components/             # about, common, contact, homepage, playstore, projects
-│   ├── data/user.ts            # todo o conteúdo: experiências, formação, projetos, apps
+│   ├── data/                   # user.ts (experiências, formação, projetos, apps) e políticas de privacidade
 │   ├── locales/{pt,en}/        # traduções, incluindo títulos e descrições de SEO
 │   ├── pages/                  # uma página por rota
 │   ├── App.tsx                 # rotas
@@ -105,7 +120,7 @@ Sem essas variáveis o site funciona normalmente; só o envio do formulário fal
 ## ✏️ Como atualizar o conteúdo
 
 - **Experiências, formação, projetos e apps:** edite `src/data/user.ts`.
-- **Textos da interface:** edite `src/locales/pt/translation.json` e `src/locales/en/translation.json`.
+- **Roadmap e textos da interface:** edite `src/locales/pt/translation.json` e `src/locales/en/translation.json`.
 - **Imagens:** sirva sempre de `public/`, nunca por link de outro site (links do LinkedIn expiram e o Google bloqueia hotlink da Play Store). Coloque o PNG/JPG em `public/` e rode `node scripts/optimize-images.mjs`.
 
 ### Criando uma página nova
@@ -114,6 +129,7 @@ Sem essas variáveis o site funciona normalmente; só o envio do formulário fal
 2. Chame `useSeo(título, descrição, caminho)` e use **um único** `<h1>`.
 3. Adicione os textos de SEO na seção `seo` das traduções.
 4. Inclua a rota em `public/sitemap.xml` e em `public/llms.txt`. O CI falha se faltar.
+5. Se a rota tiver o mesmo nome de uma pasta de `public/` (como `/projects`), inclua-a no `for` do script `build` em `package.json`. Sem isso o Nginx responde 403; o CI também verifica.
 
 ---
 
