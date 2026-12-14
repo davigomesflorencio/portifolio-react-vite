@@ -6,8 +6,9 @@ Portfólio pessoal de Davi Gomes Florencio, graduado em Ciência da Computação
 
 ## Pages
 
-- [Davi Gomes Florencio](https://davigomesflorencio.com.br/): página inicial com resumo profissional, tecnologias, experiências e formação acadêmica
-- [Sobre](https://davigomesflorencio.com.br/about): trajetória, formação na UFC Quixadá e áreas de atuação (Android, wearables, back-end e dados)
+- [Davi Gomes Florencio](https://davigomesflorencio.com.br/): página inicial com resumo profissional, tecnologias, experiências em timeline e apps em que atuou
+- [Sobre](https://davigomesflorencio.com.br/about): trajetória, formação acadêmica, certificados e áreas de atuação (Android, wearables, back-end e dados)
+- [Roadmap Mobile](https://davigomesflorencio.com.br/roadmap): roadmap de estudos de desenvolvimento mobile Android e iOS, do básico ao avançado, com observabilidade e segurança
 - [Projetos](https://davigomesflorencio.com.br/projects): principais projetos open source no GitHub (Android, Wear OS, Kotlin Multiplatform, Flutter e IA)
 - [Apps Publicados](https://davigomesflorencio.com.br/apps): aplicativos publicados para Android, Wear OS, iOS e Desktop, com foco em ferramentas de IA e produtividade
 - [Apps na Google Play](https://davigomesflorencio.com.br/playstore): aplicativos publicados na Google Play Store, com foco em Wear OS, ML Kit e ferramentas de IA

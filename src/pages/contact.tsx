@@ -45,19 +45,23 @@ const Contact = () => {
               {t("contact.title")}
             </h1>
 
-            <div className="subtitle !w-full">
-              {t("contact.description")}
-              <a
-                href={`mailto:${INFO.main.email}`}
-                className="text-secondary hover:text-primary transition-colors duration-200"
-              >
-                {INFO.main.email}
-              </a>
-              .
-              <br />
-              <br />
-              {t("contact.alternative")}
-              <ContactForm />
+            <div className="grid grid-cols-1 lg:grid-cols-2 gap-10 items-start">
+              <div className="subtitle !w-full">
+                {t("contact.description")}
+                <a
+                  href={`mailto:${INFO.main.email}`}
+                  className="text-secondary hover:text-primary transition-colors duration-200"
+                >
+                  {INFO.main.email}
+                </a>
+                .
+                <br />
+                <br />
+                {t("contact.alternative")}
+              </div>
+              <div className="w-full">
+                <ContactForm />
+              </div>
             </div>
           </div>
 

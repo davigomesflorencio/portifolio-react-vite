@@ -12,32 +12,45 @@ const Works = () => {
         icon={faBriefcase}
         title={t("homepage.experiences")}
         body={
-          <div className="flex flex-col gap-6 mb-8 ">
-            {INFO.works.map((work, index) => (
-              <div className="flex flex-row items-start w-full" key={index}>
-                <img
-                  src={work.logo}
-                  width={30}
-                  height={30}
-                  loading="lazy"
-                  decoding="async"
-                  alt={work.company}
-                  className="h-[30px] w-[30px] rounded-full shadow-[0px_4px_10px_rgba(0,0,0,0.1)] mt-1"
-                />
-                <div className="flex flex-col flex-1 ml-4 sm:flex-row sm:items-center sm:justify-between">
-                  <div className="flex flex-col">
-                    <div className="text-[18px] font-bold text-secondary">
-                      {work.company}
+          <ol className="relative ml-[15px] mb-8 border-l-2 border-tertiary">
+            {INFO.works.map((work) => {
+              const key = "contributions" in work ? work.contributions : undefined;
+              return (
+                <li key={work.company + work.duration} className="relative pl-8 pb-8 last:pb-0">
+                  <img
+                    src={work.logo}
+                    width={30}
+                    height={30}
+                    loading="lazy"
+                    decoding="async"
+                    alt={work.company}
+                    className="absolute -left-[16px] top-0 h-[30px] w-[30px] rounded-full bg-white shadow-[0px_4px_10px_rgba(0,0,0,0.1)]"
+                  />
+                  <div className="text-[18px] text-tertiary">{work.duration}</div>
+                  <div className="text-[18px] font-bold text-secondary">
+                    {work.company}
+                  </div>
+                  <div className="text-[16px] text-secondary">{work.title}</div>
+                  {key && (
+                    <div className="mt-3">
+                      <div className="text-[16px] font-bold text-secondary">
+                        {t(`homepage.${key}Title`)}
+                      </div>
+                      <ul className="list-disc pl-6 mt-2 space-y-1 text-[16px] leading-[24px] text-secondary">
+                        {(
+                          t(`homepage.${key}Items`, {
+                            returnObjects: true,
+                          }) as string[]
+                        ).map((item) => (
+                          <li key={item}>{item}</li>
+                        ))}
+                      </ul>
                     </div>
-                    <div className="text-[16px] text-secondary">{work.title}</div>
-                  </div>
-                  <div className="text-[18px] text-tertiary whitespace-nowrap sm:ml-4 mt-1 sm:mt-0">
-                    {work.duration}
-                  </div>
-                </div>
-              </div>
-            ))}
-          </div>
+                  )}
+                </li>
+              );
+            })}
+          </ol>
         }
       />
     </div>

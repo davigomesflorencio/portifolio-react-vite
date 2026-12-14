@@ -1,19 +1,11 @@
-const AnalistStack = () => {
-  return (
-    <div className="flex flex-row flex-wrap items-center justify-center gap-x-8 gap-y-6 w-full mt-10">
-      <div className="flex items-center justify-center">
-        <div>
-          <img src="/ic_neurokit.webp" alt="Logo do NeuroKit" width={450} height={116} loading="lazy" decoding="async" className="h-[80px] sm:h-[130px] w-auto" />
-        </div>
-      </div>
+import LogoRow from "./logoRow";
+import { logo } from "../common/logoSrcSet";
 
-      <div className="flex items-center justify-center">
-        <div>
-          <img src="/ic_graph_theory.webp" alt="Ícone de Teoria dos Grafos" width={450} height={450} loading="lazy" decoding="async" className="h-[80px] sm:h-[130px] w-auto" />
-        </div>
-      </div>
-    </div>
-  );
-};
+const logos = [
+  logo("/back/python.webp", "Python", 240, 240),
+  logo("/ic_graph_theory.webp", "Teoria dos Grafos", 450, 450),
+];
+
+const AnalistStack = () => <LogoRow logos={logos} direction="right" />;
 
 export default AnalistStack;

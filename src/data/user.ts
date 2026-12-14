@@ -567,6 +567,19 @@ const INFO = {
       logo: "https://cdn.jsdelivr.net/npm/programming-languages-logos/src/javascript/javascript.png",
     },
   ],
+  certificates: [
+      "NLW Agents – Avançado: RocketSeat",
+      "NLW Operator – Python: RocketSeat",
+      "M001: MongoDB Basics",
+      "Curso Angular 9 - Essencial",
+      "M200J: MongoDB Java for Java Developers",
+      "Docker para Desenvolvedores (com Docker Swarm e Kubernetes)",
+      "Curso Certificação Amazon AWS Certified Cloud Practitioner CLF-C02",
+      "iOS Development Masterclass 2026 – SwiftUI, SwiftData, AI",
+      "Segurança Cibernética V.05/23 - Be Compliance (ou be. LGPD | Standards | Compliance)",
+      "Segurança da Informação [V.10/2024]",
+      "Be Compliance (ou be. LGPD | Standards | Compliance)"
+  ],
   academic: [
     {
       institution: "UFC Campus Quixadá",
@@ -587,12 +600,14 @@ const INFO = {
       title: "Desenvolvedor Mobile Android",
       duration: "Mar 2026 - Atual",
       logo: "/logos/fcamara.webp",
+      contributions: "casas",
     },
     {
       company: "Insight Data Science Lab",
       title: "Desenvolvedor Mobile Pleno",
       duration: "Mar 2023 - Dez 2025",
       logo: "/logos/insight-data-science-lab.webp",
+      contributions: "samsung",
     },
     {
       company: "NEX2ME",
