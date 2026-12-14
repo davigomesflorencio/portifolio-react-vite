@@ -165,7 +165,8 @@ const Particles: React.FC<ParticlesProps> = ({
       };
 
       if (moveParticlesOnHover) {
-        container.addEventListener("mousemove", handleMouseMove);
+        // A camada não recebe cliques (pointer-events: none), então o mouse é lido da janela
+        window.addEventListener("mousemove", handleMouseMove);
       }
 
       const count = particleCount;
@@ -279,7 +280,7 @@ const Particles: React.FC<ParticlesProps> = ({
         pause();
         window.removeEventListener("resize", resize);
         if (moveParticlesOnHover) {
-          container.removeEventListener("mousemove", handleMouseMove);
+          window.removeEventListener("mousemove", handleMouseMove);
         }
         if (container.contains(gl.canvas)) {
           container.removeChild(gl.canvas);
@@ -323,7 +324,7 @@ const Particles: React.FC<ParticlesProps> = ({
   ]);
 
   return (
-    <div ref={containerRef} className={`absolute w-full h-full ${className}`} />
+    <div ref={containerRef} className={`absolute w-full h-full pointer-events-none ${className ?? ""}`} />
   );
 };
 

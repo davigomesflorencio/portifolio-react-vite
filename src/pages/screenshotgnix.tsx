@@ -66,6 +66,7 @@ const ScreenshotGnix = () => {
             width: "100%",
             height: "500px",
             position: "absolute",
+            pointerEvents: "none",
             marginInline: "auto",
           }}
         >
