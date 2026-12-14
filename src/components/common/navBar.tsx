@@ -57,6 +57,11 @@ const NavBar = (props: NavBarProps) => {
                 <Link to="/projects">{t("nav.projects")}</Link>
               </li>
               <li
+                className={`font-bold text-[110%] ${active === "roadmap" ? "text-accent" : "text-primary dark:text-[#f4f4f5] hover:text-accent transition-colors duration-300"}`}
+              >
+                <Link to="/roadmap">{t("nav.roadmap")}</Link>
+              </li>
+              <li
                 className={`font-bold text-center text-[110%] ${active === "playstore" ? "text-accent" : "text-primary dark:text-[#f4f4f5] hover:text-accent transition-colors duration-300"}`}
               >
                 <Link to="/apps">{t("nav.playstore")}</Link>

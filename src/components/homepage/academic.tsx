@@ -12,32 +12,31 @@ const Academic = () => {
         icon={faBriefcase}
         title={t("homepage.academic")}
         body={
-          <div className="flex flex-col w-[100%] gap-6 mb-8 ">
-            {INFO.academic.map((work, index) => (
-              <div className="flex items-center w-full" key={index}>
+          <ol className="relative ml-[15px] mb-8 border-l-2 border-tertiary">
+            {INFO.academic.map((item) => (
+              <li
+                key={item.title + item.duration}
+                className="relative pl-8 pb-8 last:pb-0"
+              >
                 <img
-                  src={work.logo}
+                  src={item.logo}
                   width={30}
                   height={30}
                   loading="lazy"
                   decoding="async"
-                  alt={work.title}
-                  className="h-[30px] w-[30px] rounded-full shadow-[0px_4px_10px_rgba(0,0,0,0.1)]"
+                  alt={item.institution}
+                  className="absolute -left-[16px] top-0 h-[30px] w-[30px] rounded-full bg-white shadow-[0px_4px_10px_rgba(0,0,0,0.1)]"
                 />
-                <div className="flex flex-col ml-4 mr-auto">
-                  <div className="text-[18px] font-bold text-secondary">
-                    {work.title}
-                  </div>
-                  <div className="text-[16px] text-secondary">
-                    {work.duration}
-                  </div>
-                  <div className="text-[18px] font-bold text-secondary">
-                    {work.institution}
-                  </div>
+                <div className="text-[18px] text-tertiary">{item.duration}</div>
+                <div className="text-[18px] font-bold text-secondary">
+                  {item.title}
                 </div>
-              </div>
+                <div className="text-[16px] text-secondary">
+                  {item.institution}
+                </div>
+              </li>
             ))}
-          </div>
+          </ol>
         }
       />
     </div>

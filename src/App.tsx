@@ -12,6 +12,7 @@ const Homepage = lazy(() => import("./pages/homepage"));
 const About = lazy(() => import("./pages/about"));
 const Projects = lazy(() => import("./pages/projects"));
 const Notfound = lazy(() => import("./pages/404"));
+const Roadmap = lazy(() => import("./pages/roadmap"));
 const Contact = lazy(() => import("./pages/contact"));
 const PlayStore = lazy(() => import("./pages/playstore"));
 const ScreenshotGnix = lazy(() => import("./pages/screenshotgnix"));
@@ -56,6 +57,7 @@ export default function App() {
           <Route path="/" element={<Homepage />} />
           <Route path="/about" element={<About />} />
           <Route path="/projects" element={<Projects />} />
+          <Route path="/roadmap" element={<Roadmap />} />
           <Route path="/contact" element={<Contact />} />
           <Route path="/apps" element={<PlayStore />} />
           <Route path="/playstore" element={<PlayStore />} />

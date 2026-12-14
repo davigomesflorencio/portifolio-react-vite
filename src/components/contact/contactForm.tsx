@@ -37,7 +37,7 @@ const ContactForm = () => {
   };
 
   return (
-    <div className="w-full max-w-[600px] mt-10">
+    <div className="w-full max-w-[600px] mt-10 lg:mt-0">
       <form ref={form} className="flex flex-col gap-5" onSubmit={sendEmail}>
         <div className="flex flex-col gap-2">
           <label

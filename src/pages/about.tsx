@@ -5,16 +5,15 @@ import useSeo from "../components/common/useSeo";
 import NavBar from "../components/common/navBar";
 import Socials from "../components/about/socials";
 
+import Academic from "../components/homepage/academic";
+import StackLoops from "../components/about/stackLoops";
+import Certificates from "../components/about/certificates";
 import Footer from "../components/common/fotter";
 import Stack from "../components/about/stack";
 import WearableStack from "../components/about/wearable_stack";
 import ComplementStack from "../components/about/complement_stack";
 import AnalistStack from "../components/about/analist_stack";
-import { MapContainer, Marker, Popup, TileLayer } from "react-leaflet";
-import "leaflet/dist/leaflet.css";
 import Particles from "../components/common/particles";
-
-const position: [number, number] = [-4.979116, -39.056291];
 
 const About = () => {
   const { t } = useTranslation();
@@ -57,24 +56,6 @@ const About = () => {
 
                 <div className="subtitle !w-full max-lg:pt-5 dark:text-[#f4f4f5]">
                   {t("about.greeting")}
-                  <div className="w-full h-[440px] mt-10">
-                    <MapContainer
-                      center={position}
-                      zoom={15}
-                      scrollWheelZoom={false}
-                      style={{ height: "100%", width: "100%" }}
-                    >
-                      <TileLayer
-                        attribution='&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'
-                        url="https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png"
-                      />
-                      <Marker position={position}>
-                        <Popup>{t("about.map_popup")}</Popup>
-                      </Marker>
-                    </MapContainer>
-                  </div>
-                  <br />
-                  <br />
                   {t("about.intro_mobile")}
                   <Stack />
                   <br />
@@ -85,6 +66,7 @@ const About = () => {
                   <br />
                   {t("about.experience_backend")}
                   <ComplementStack />
+                  <StackLoops />
                   <br />
                   <br />
                   {t("about.experience_data")}
@@ -92,6 +74,12 @@ const About = () => {
                   <br />
                   <br />
                   {t("about.experience_career")}
+                  <div className="mt-10">
+                    <Academic />
+                  </div>
+                  <div className="mt-10">
+                    <Certificates />
+                  </div>
                 </div>
               </div>
             </div>

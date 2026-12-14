@@ -4,31 +4,51 @@
         "about": "About",
         "projects": "Projects",
         "playstore": "Apps",
-        "contact": "Contact"
+        "contact": "Contact",
+        "roadmap": "Roadmap"
     },
     "homepage": {
         "title": "Mobile Developer : Android | IOS | Kotlin | Flutter | Kotlin Multiplatform | Java ",
         "description": "Mid-level Mobile Developer with 5+ years of experience in high-impact projects — from the Casas Bahia multi-brand e-commerce app to AI research at Samsung, systems for the SSPDS of Ceará, and mobile applications with a university patent.\n\nSpecialized in native Android and wearables (Kotlin, Jetpack Compose, Kotlin Multiplatform, Flutter/Dart), with MVVM/MVI, Clean Architecture, dependency injection and a complete testing pyramid. On the back-end, microservices in Java Spring Boot, WebFlux and Scala, with Docker, Kubernetes and Apache Kafka.",
         "casasTitle": "Contributions to the Casas Bahia app (FCamara)",
-        "casasItems": ["60% reduction in unit test build time", "30% reduction in production APK size (R8/ProGuard)", "20% reduction in release build time", "Migration of +500 files from RxJava to Coroutines/Flow and XML and Jetpack Compose interoperability", "Multi-module restructuring with SOLID and Clean Code, removing +40k legacy lines", "Migration to Android API 37, certificate pinning and mTLS", "AI in code review with GitHub Agentic Workflows and updated project documentation"],
+        "casasItems": [
+            "60% reduction in unit test build time",
+            "30% reduction in production APK size (R8/ProGuard)",
+            "20% reduction in release build time",
+            "Migration of +500 files from RxJava to Coroutines/Flow and XML and Jetpack Compose interoperability",
+            "Multi-module restructuring with SOLID and Clean Code, removing +40k legacy lines",
+            "Migration to Android API 37, certificate pinning and mTLS",
+            "AI in code review with GitHub Agentic Workflows and updated project documentation"
+        ],
         "samsungTitle": "Contributions to Samsung AI4Wellness (Insight Data Science Lab)",
-        "samsungItems": ["Native apps for Android and Samsung Galaxy Watch with Kotlin, Jetpack Compose and Kotlin Multiplatform", "Physiological metrics collection with Samsung Health Connect and Health Sensor SDK", "90% test coverage across unit, integration and UI tests", "Physiological signal analysis with NeuroKit (Python) and REST sync with Retrofit", "Observability with Firebase Analytics, Crashlytics and Android Profiler", "Stable app in continuous use in active research"],
+        "samsungItems": [
+            "Native apps for Android and Samsung Galaxy Watch with Kotlin, Jetpack Compose and Kotlin Multiplatform",
+            "Physiological metrics collection with Samsung Health Connect and Health Sensor SDK",
+            "90% test coverage across unit, integration and UI tests",
+            "Physiological signal analysis with NeuroKit (Python) and REST sync with Retrofit",
+            "Observability with Firebase Analytics, Crashlytics and Android Profiler",
+            "Stable app in continuous use in active research"
+        ],
         "experiences": "Professional Experiences",
         "academic": "Academic Background",
         "technologies": "Technologies",
         "seeProjects": "See projects",
         "seeApps": "See published apps",
-        "aboutMe": "About me"
+        "aboutMe": "About me",
+        "connect": "Social links and CV",
+        "mobileStack": "My Mobile Stack"
     },
     "about": {
         "title": "I'm Davi Gomes Florencio. I live in Brazil, where I design the future.",
-        "greeting": "My name is Davi Gomes Florencio and I am an Information Technology Technician from EEEP Capelão Frei Orlando and a Computer Science Graduate from the Federal University of Ceará Quixadá Campus,",
-        "map_popup": "UFC Quixadá Campus \n Where my academic journey was consolidated.",
+        "greeting": "I hold a technical degree in Computer Science from EEEP Capelão Frei Orlando and a Computer Science degree from UFC Quixadá.",
         "intro_mobile": "I am a Mid-level Mobile Developer with 5+ years of experience, focused on native Android, wearables, iOS and cross-platform, specialized in Kotlin, Jetpack Compose, Kotlin Multiplatform, Java and Flutter.",
-        "experience_android": "I currently work on the CoreApps squad of the Casas Bahia multi-brand e-commerce app (via FCamara), modernizing a mission-critical hybrid codebase: RxJava to Coroutines/Flow migration (+500 files), XML and Jetpack Compose interoperability, multi-module restructuring with SOLID and Clean Code (+40k legacy lines removed), migration to Android API 37, and certificate pinning and mTLS updates. I cut unit test build time by 60%, production APK size by 30% (R8/ProGuard) and release build time by 20%, updated the project documentation, and introduced AI into code review with GitHub Agentic Workflows. Before that, on the Samsung AI4Wellness project, I built native apps for Android and Samsung Galaxy Watch with Kotlin, Jetpack Compose, KMP, the Samsung Health Sensor SDK and 90% test coverage, now in continuous use in active research.",
-        "experience_backend": "I complement my mobile work with Back-End in Java Spring Boot, WebFlux, Scala and Python, building REST APIs and microservices with Apache Kafka, Docker and Kubernetes, plus CI/CD with GitHub Actions, Azure Pipelines and Harness.",
-        "experience_data": "I also work with physiological signal analysis using NeuroKit, Graph Theory, and AI agents to speed up refactoring, dependency analysis and documentation.",
-        "experience_career": "Before mobile, I worked on back-end at SSPDS Ceará (Scala, Spring Boot, Kafka, Docker and Kubernetes), full stack at Nex2Me (React, TypeScript and Node.js) and Flutter at NPI UFC Quixadá. At UFC I was a teaching assistant for Algorithm Design and Analysis and published papers at the university's Encontros Universitários. Today I prioritize quality and security: 80%+ test coverage, mTLS, certificate pinning and agile methodologies (Scrum/Kanban)."
+        "experience_android": "I currently work on the CoreApps squad of the Casas Bahia multi-brand app (FCamara), modernizing a hybrid codebase: RxJava to Coroutines/Flow migration, XML and Compose interoperability, 60% faster test builds and a 30% smaller APK. Before that, I built Android and Galaxy Watch apps for Samsung AI4Wellness, now used in active research.",
+        "experience_backend": "On the back-end, I use Java Spring Boot, WebFlux, Scala and Python, with Kafka, Docker, Kubernetes and CI/CD.",
+        "experience_data": "I also analyze physiological signals with NeuroKit and use AI agents for refactoring and documentation.",
+        "experience_career": "Before mobile, I worked on back-end at SSPDS Ceará, full stack at Nex2Me and Flutter at UFC NPI. I prioritize quality and security: 80%+ test coverage, mTLS and certificate pinning.",
+        "certificates": "Certificates and Courses",
+        "frontStack": "My Front-end Stack",
+        "backStack": "My Back-end Stack"
     },
     "projects": {
         "title": "Main projects on my GitHub:"
@@ -95,6 +115,128 @@
         "notfound": {
             "title": "Page not found | Davi Gomes Florencio",
             "description": "The page you are looking for was not found."
+        },
+        "roadmap": {
+            "title": "Mobile Roadmap Android and iOS | Davi Gomes Florencio",
+            "description": "Study roadmap for Android (Kotlin, Compose) and iOS (Swift, SwiftUI) mobile development, from basics to advanced."
         }
+    },
+    "roadmap": {
+        "title": "Mobile Roadmap: Android and iOS",
+        "subtitle": "The path I would follow (and follow) to become a mobile developer, from zero to advanced.",
+        "android": "Android",
+        "ios": "iOS",
+        "android_phases": [
+            {
+                "t": "1. Fundamentals",
+                "i": [
+                    "Logic and data structures",
+                    "Git and GitHub",
+                    "Kotlin: null safety, coroutines, collections",
+                    "Android Studio and Activity lifecycle"
+                ]
+            },
+            {
+                "t": "2. Modern UI",
+                "i": [
+                    "Jetpack Compose and Material 3",
+                    "Navigation and state (State, ViewModel)",
+                    "Adaptive layouts and accessibility",
+                    "XML ↔ Compose interoperability"
+                ]
+            },
+            {
+                "t": "3. Architecture and data",
+                "i": [
+                    "MVVM/MVI and Clean Architecture",
+                    "Dependency injection (Hilt/Koin)",
+                    "Retrofit, Room and DataStore",
+                    "Coroutines and Flow"
+                ]
+            },
+            {
+                "t": "4. Quality",
+                "i": [
+                    "Unit, integration and UI tests",
+                    "CI/CD (GitHub Actions)"
+                ]
+            },
+            {
+                "t": "5. Observability and security",
+                "i": [
+                    "Crashlytics, Analytics and Performance Monitoring",
+                    "Structured logs (Timber) and Android Profiler",
+                    "Secure storage: Keystore and EncryptedSharedPreferences",
+                    "Certificate pinning, mTLS and R8 obfuscation",
+                    "OWASP MASVS and Play Integrity"
+                ]
+            },
+            {
+                "t": "6. Advanced",
+                "i": [
+                    "Multi-module and performance (R8, baseline profiles)",
+                    "Kotlin Multiplatform",
+                    "Wear OS and Health Services",
+                    "Publishing on the Play Store"
+                ]
+            }
+        ],
+        "ios_phases": [
+            {
+                "t": "1. Fundamentals",
+                "i": [
+                    "Swift: optionals, protocols, enums",
+                    "Xcode and app lifecycle",
+                    "Git and GitHub",
+                    "Apple developer account and simulators"
+                ]
+            },
+            {
+                "t": "2. Modern UI",
+                "i": [
+                    "SwiftUI and navigation",
+                    "State, Binding and Observation",
+                    "UIKit for interoperability",
+                    "Accessibility and Dynamic Type"
+                ]
+            },
+            {
+                "t": "3. Architecture and data",
+                "i": [
+                    "MVVM and Clean Architecture",
+                    "URLSession and async/await",
+                    "SwiftData / Core Data",
+                    "Swift Package Manager"
+                ]
+            },
+            {
+                "t": "4. Quality",
+                "i": [
+                    "XCTest and UI tests",
+                    "Xcode Cloud / Fastlane"
+                ]
+            },
+            {
+                "t": "5. Observability and security",
+                "i": [
+                    "Crashlytics, Analytics and MetricKit",
+                    "Logging with OSLog and Instruments",
+                    "Keychain and Secure Enclave",
+                    "App Transport Security and certificate pinning",
+                    "OWASP MASVS and App Attest"
+                ]
+            },
+            {
+                "t": "6. Advanced",
+                "i": [
+                    "Concurrency with actors",
+                    "Kotlin Multiplatform sharing logic with Android",
+                    "WidgetKit and Apple Watch",
+                    "Publishing on the App Store"
+                ]
+            }
+        ],
+        "years_label": "developer for {{count}} years",
+        "summary": "Mid-level Mobile Developer: native Android, wearables and cross-platform with Kotlin, Jetpack Compose and Flutter. Now on the Casas Bahia multi-brand app; previously AI research with Samsung."
     }
 }
