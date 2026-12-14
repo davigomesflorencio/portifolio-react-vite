@@ -7,7 +7,7 @@ import { Route, Routes } from "react-router-dom";
 const GA_EVENTS = ["pointerdown", "keydown", "scroll", "touchstart"] as const;
 const GA_FALLBACK_DELAY_MS = 5000;
 
-// Cada página vira um chunk separado: a home não baixa Leaflet, EmailJS etc.
+// Cada página vira um chunk separado: a home não baixa EmailJS etc.
 const Homepage = lazy(() => import("./pages/homepage"));
 const About = lazy(() => import("./pages/about"));
 const Projects = lazy(() => import("./pages/projects"));
