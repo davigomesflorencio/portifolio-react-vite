@@ -104,6 +104,10 @@
             "title": "Política de Privacidade - Sudoku Powers",
             "description": "Política de privacidade do jogo Sudoku Powers para Android e iOS."
         },
+        "acordaiPrivacy": {
+            "title": "Política de Privacidade - Acordaí",
+            "description": "Política de privacidade do Acordaí, despertador para relógios Wear OS."
+        },
         "scanner": {
             "title": "Scanner MLKIT | Digitalizador de documentos para Android",
             "description": "Scanner MLKIT: app Android para digitalizar, aprimorar e exportar documentos em PDF usando o Google ML Kit Document Scanner."

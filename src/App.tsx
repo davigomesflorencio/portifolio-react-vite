@@ -21,6 +21,7 @@ const ScreenshotGnixPrivacy = lazy(
 );
 const SudokuPower = lazy(() => import("./pages/sudokupower"));
 const SudokuPowerPrivacy = lazy(() => import("./pages/sudokupowerPrivacy"));
+const AcordaiPrivacy = lazy(() => import("./pages/acordaiPrivacy"));
 const ScannerMLKit = lazy(() => import("./pages/scannermlkit"));
 const FaceDetector = lazy(() => import("./pages/facedetector"));
 
@@ -65,6 +66,7 @@ export default function App() {
           <Route path="/screenshot/privacy-policy" element={<ScreenshotGnixPrivacy />} />
           <Route path="/sudokupower" element={<SudokuPower />} />
           <Route path="/sudokupower/privacy-policy" element={<SudokuPowerPrivacy />} />
+          <Route path="/acordai/privacy-policy" element={<AcordaiPrivacy />} />
           <Route path="/scanner-mlkit" element={<ScannerMLKit />} />
           <Route path="/facedetector-mlkit" element={<FaceDetector />} />
           <Route path="*" element={<Notfound />} />
