@@ -31,6 +31,42 @@ const INFO = {
 
   projects: [
     {
+      title: "print-gnix",
+      description:
+        "App para macOS em SwiftUI que cria screenshots bonitos: mockup de MacBook ou moldura simples, fundo em gradiente, bordas arredondadas e sombra. Exporta PNG 3840×2400.",
+      logo: "/mobile/swift.webp",
+      linkText: "View Project",
+      link: "https://github.com/davigomesflorencio/print-gnix",
+      linkImage: "https://raw.githubusercontent.com/davigomesflorencio/print-gnix/main/docs/prints/macbook.png",
+    },
+    {
+      title: "gemmasenpai-app",
+      description:
+        "App de animes em Kotlin Multiplatform + Compose Multiplatform (Android e iOS): o usuário faz pedidos em linguagem natural e o Gemma monta a interface.",
+      logo: "https://cdn.jsdelivr.net/npm/programming-languages-logos/src/kotlin/kotlin.png",
+      linkText: "View Project",
+      link: "https://github.com/davigomesflorencio/gemmasenpai-app",
+      linkImage: "https://raw.githubusercontent.com/davigomesflorencio/gemmasenpai-app/main/docs/screenshot-android.png",
+    },
+    {
+      title: "gemmasenpai-backend",
+      description:
+        "Back-end em Python (FastAPI) do GemmaSenpai: o Gemma com LiteRT-LM interpreta o pedido, busca dados no Jikan e TMDB e devolve a interface em JSON A2UI por SSE.",
+      logo: "https://cdn.jsdelivr.net/npm/programming-languages-logos/src/python/python.png",
+      linkText: "View Project",
+      link: "https://github.com/davigomesflorencio/gemmasenpai-backend",
+      linkImage: "",
+    },
+    {
+      title: "applewatchcodekotlin",
+      description:
+        "App para Apple Watch em SwiftUI que mostra as informações do dia escritas como o código de uma classe Kotlin.",
+      logo: "/mobile/swift.webp",
+      linkText: "View Project",
+      link: "https://github.com/davigomesflorencio/applewatchcodekotlin",
+      linkImage: "https://raw.githubusercontent.com/davigomesflorencio/applewatchcodekotlin/main/screenshots/01-series-46mm.png",
+    },
+    {
       title: "example_compose_progressive_blur",
       description:
         "App de demonstração do Progressive Blur do Jetpack Compose, aplicado em capas de álbuns de rock.",
