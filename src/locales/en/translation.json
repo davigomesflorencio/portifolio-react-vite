@@ -117,8 +117,12 @@
             "description": "Scanner MLKIT: Android app to scan, enhance and export documents as PDF using the Google ML Kit Document Scanner."
         },
         "facedetector": {
-            "title": "Face Detector DF MLKit | Face detection on Android",
-            "description": "Face Detector DF MLKit: real-time face detection Android app with Google ML Kit, processing everything on device."
+            "title": "Face Detector DF MLKit | Face detection for Android and iOS",
+            "description": "Face Detector DF MLKit: real-time face detection app for Android and iOS with Google ML Kit, processing everything on device."
+        },
+        "facedetectorPrivacy": {
+            "title": "Privacy Policy - Face Detector DF MLKit",
+            "description": "Privacy policy of the Face Detector DF MLKit (Face Detect Scan) app for Android and iOS."
         },
         "notfound": {
             "title": "Page not found | Davi Gomes Florencio",
