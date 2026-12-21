@@ -23,7 +23,8 @@ Portfólio pessoal de Davi Gomes Florencio, graduado em Ciência da Computação
 - [Acordaí](https://davigomesflorencio.com.br/acordai): despertador para relógios Wear OS, feito em Kotlin com Jetpack Compose
 - [Política de Privacidade — Acordaí](https://davigomesflorencio.com.br/acordai/privacy-policy): política de privacidade do Acordaí, despertador para Wear OS
 - [Scanner MLKIT](https://davigomesflorencio.com.br/scanner-mlkit): app Android para digitalizar documentos e exportar em PDF com o Google ML Kit Document Scanner
-- [Face Detector DF MLKit](https://davigomesflorencio.com.br/facedetector-mlkit): app Android de detecção facial em tempo real com Google ML Kit, processado no próprio dispositivo
+- [Face Detector DF MLKit](https://davigomesflorencio.com.br/facedetector-mlkit): app Android e iOS de detecção facial em tempo real com Google ML Kit, processado no próprio dispositivo
+- [Política de Privacidade — Face Detector DF MLKit](https://davigomesflorencio.com.br/facedetector-mlkit/privacy-policy): política de privacidade do Face Detector DF MLKit para Android e iOS
 
 ## Optional
 

@@ -25,6 +25,7 @@ const Acordai = lazy(() => import("./pages/acordai"));
 const AcordaiPrivacy = lazy(() => import("./pages/acordaiPrivacy"));
 const ScannerMLKit = lazy(() => import("./pages/scannermlkit"));
 const FaceDetector = lazy(() => import("./pages/facedetector"));
+const FaceDetectorPrivacy = lazy(() => import("./pages/facedetectorPrivacy"));
 
 export default function App() {
   useEffect(() => {
@@ -71,6 +72,7 @@ export default function App() {
           <Route path="/acordai/privacy-policy" element={<AcordaiPrivacy />} />
           <Route path="/scanner-mlkit" element={<ScannerMLKit />} />
           <Route path="/facedetector-mlkit" element={<FaceDetector />} />
+          <Route path="/facedetector-mlkit/privacy-policy" element={<FaceDetectorPrivacy />} />
           <Route path="*" element={<Notfound />} />
         </Routes>
       </Suspense>

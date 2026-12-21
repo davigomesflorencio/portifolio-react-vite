@@ -52,7 +52,8 @@ As animações (fade, texto em gradiente, card inclinado) são feitas com CSS e 
 | `/screenshot` | Screenshot Gnix |
 | `/screenshot/privacy-policy` | Política de privacidade do Screenshot Gnix |
 | `/scanner-mlkit` | Scanner MLKIT (app + política de privacidade) |
-| `/facedetector-mlkit` | Face Detector DF MLKit (app + política de privacidade) |
+| `/facedetector-mlkit` | Face Detector DF MLKit |
+| `/facedetector-mlkit/privacy-policy` | Política de privacidade do Face Detector DF MLKit |
 | `/contact` | Contato |
 
 ---

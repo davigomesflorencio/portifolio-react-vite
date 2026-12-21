@@ -1,189 +1,16 @@
 import React, { useEffect } from "react";
+import { Link } from "react-router-dom";
 import { useTranslation } from "react-i18next";
 import useSeo from "../components/common/useSeo";
 import NavBar from "../components/common/navBar";
 import Footer from "../components/common/fotter";
 import Particles from "../components/common/particles";
 import GradientText from "../components/common/gradientText";
-
-const privacyPolicySections = [
-  {
-    title: "1. Introdução",
-    content: (
-      <p>
-        O <strong>Face Detector DF MLKit</strong> é um aplicativo que utiliza o{" "}
-        <strong>ML Kit do Google</strong> para detecção de rostos em tempo real.
-        Esta política descreve como seus dados são tratados, garantindo
-        transparência, segurança e conformidade com as diretrizes do Google e
-        leis de privacidade aplicáveis.
-      </p>
-    ),
-  },
-  {
-    title: "2. Coleta e Processamento de Dados",
-    content: (
-      <>
-        <p className="font-semibold mb-2">2.1 Processamento pelo ML Kit</p>
-        <ul className="list-disc list-inside space-y-1 mb-4">
-          <li>
-            A detecção de rostos ocorre inteiramente no dispositivo (on-device).
-          </li>
-          <li>
-            Nenhuma imagem, vídeo ou dado facial é enviado a servidores
-            externos.
-          </li>
-          <li>Os dados processados não são armazenados após o uso.</li>
-        </ul>
-
-        <p className="font-semibold mb-2">2.2 Permissões Requeridas</p>
-        <div className="overflow-x-auto mb-4">
-          <table className="w-full text-sm border-collapse">
-            <thead>
-              <tr className="bg-gray-100 dark:bg-zinc-800">
-                <th className="border border-gray-300 dark:border-zinc-600 px-3 py-2 text-left">
-                  Permissão
-                </th>
-                <th className="border border-gray-300 dark:border-zinc-600 px-3 py-2 text-left">
-                  Finalidade
-                </th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr>
-                <td className="border border-gray-300 dark:border-zinc-600 px-3 py-2">
-                  Câmera
-                </td>
-                <td className="border border-gray-300 dark:border-zinc-600 px-3 py-2">
-                  Captura de vídeo em tempo real para detecção facial.
-                </td>
-              </tr>
-              <tr>
-                <td className="border border-gray-300 dark:border-zinc-600 px-3 py-2">
-                  Internet (Opcional)
-                </td>
-                <td className="border border-gray-300 dark:border-zinc-600 px-3 py-2">
-                  Atualizações do app e análises de uso (Firebase Analytics, se
-                  aplicável).
-                </td>
-              </tr>
-            </tbody>
-          </table>
-        </div>
-
-        <p className="font-semibold mb-2">2.3 Dados Opcionais</p>
-        <ul className="list-disc list-inside space-y-1">
-          <li>
-            <strong>Dados de diagnóstico (logs):</strong> Coletados apenas com
-            consentimento para melhorias no app.
-          </li>
-          <li>
-            <strong>Metadados do dispositivo (modelo, SO):</strong> Usados para
-            otimização de desempenho.
-          </li>
-        </ul>
-      </>
-    ),
-  },
-  {
-    title: "3. Uso dos Dados",
-    content: (
-      <ul className="list-disc list-inside space-y-1">
-        <li>
-          <strong>Funcionalidade principal:</strong> Detecção facial 100% local,
-          sem envio de dados a terceiros.
-        </li>
-        <li>
-          <strong>Melhorias no app:</strong> Análise de erros e desempenho
-          (dados anônimos agregados).
-        </li>
-        <li>
-          Nenhum dado facial ou imagem é compartilhado, vendido ou utilizado
-          para identificação pessoal.
-        </li>
-      </ul>
-    ),
-  },
-  {
-    title: "4. Compartilhamento de Dados",
-    content: (
-      <ul className="list-disc list-inside space-y-1">
-        <li>
-          <strong>Zero compartilhamento</strong> de imagens, vídeos ou dados
-          faciais.
-        </li>
-        <li>
-          Dados agregados e anônimos (estatísticas de uso) podem ser utilizados
-          para análises (ex.: Firebase Analytics).
-        </li>
-      </ul>
-    ),
-  },
-  {
-    title: "5. Segurança",
-    content: (
-      <ul className="list-disc list-inside space-y-1">
-        <li>
-          <strong>Processamento offline:</strong> Todo o reconhecimento ocorre
-          no dispositivo.
-        </li>
-        <li>
-          <strong>Armazenamento local (opcional):</strong> Se o usuário salvar
-          imagens, elas ficam restritas ao dispositivo.
-        </li>
-        <li>
-          Sem coleta de dados biométricos (pontos faciais, geometria do rosto,
-          etc.).
-        </li>
-      </ul>
-    ),
-  },
-  {
-    title: "6. Alterações na Política",
-    content: (
-      <>
-        <p className="mb-2">Mudanças serão comunicadas via:</p>
-        <ul className="list-disc list-inside space-y-1">
-          <li>Notificação no app.</li>
-          <li>Aviso nesta página.</li>
-        </ul>
-      </>
-    ),
-  },
-  {
-    title: "7. Seus Direitos",
-    content: (
-      <ul className="list-disc list-inside space-y-1">
-        <li>
-          Revogar permissões a qualquer momento (via configurações do
-          dispositivo).
-        </li>
-        <li>
-          Solicitar exclusão de dados (se aplicável, para logs ou imagens
-          salvas).
-        </li>
-      </ul>
-    ),
-  },
-  {
-    title: "8. Contato",
-    content: (
-      <ul className="list-disc list-inside space-y-1">
-        <li>
-          <strong>Desenvolvedor:</strong> Davi Gomes
-        </li>
-        <li>
-          <strong>E-mail:</strong>{" "}
-          <a
-            href="mailto:davigomesflorencio@gmail.com"
-            className="text-cyan-500 hover:underline"
-          >
-            davigomesflorencio@gmail.com
-          </a>
-        </li>
-      </ul>
-    ),
-  },
-];
+import {
+  getPrivacyPolicySections,
+  PRIVACY_POLICY_LAST_UPDATED,
+  PRIVACY_POLICY_SUMMARY,
+} from "../data/faceDetectorPrivacyPolicy";
 
 const features = [
   {
@@ -225,7 +52,9 @@ const features = [
 ];
 
 const FaceDetector = () => {
-  const { t } = useTranslation();
+  const { t, i18n } = useTranslation();
+  const isEn = i18n.language.startsWith("en");
+  const privacySections = getPrivacyPolicySections(i18n.language);
   useSeo(t("seo.facedetector.title"), t("seo.facedetector.description"), "/facedetector-mlkit");
   useEffect(() => {
     window.scrollTo(0, 0);
@@ -284,19 +113,20 @@ const FaceDetector = () => {
             </h1>
 
             <p className="subtitle max-w-2xl">
-              Aplicativo Android de detecção facial em tempo real utilizando o{" "}
-              <strong>Google ML Kit</strong>. Detecte rostos com alta precisão
-              diretamente no seu dispositivo, sem envio de dados para servidores
-              externos.
+              Aplicativo para <strong>Android</strong> e <strong>iOS</strong> de
+              detecção facial em tempo real utilizando o{" "}
+              <strong>Google ML Kit</strong>. Detecte rostos pela câmera ou em
+              fotos da galeria diretamente no seu dispositivo, sem envio de
+              imagens para servidores externos.
             </p>
 
             <div className="flex flex-wrap justify-center gap-3 mt-2">
               {[
                 "Android",
+                "iOS",
+                "Flutter",
                 "Google ML Kit",
                 "Face Detection",
-                "Real-time",
-                "Kotlin",
               ].map((tag) => (
                 <span
                   key={tag}
@@ -307,15 +137,21 @@ const FaceDetector = () => {
               ))}
             </div>
 
-            <div className="flex gap-4 mt-2">
+            <div className="flex flex-wrap justify-center gap-4 mt-2">
               <a
                 href="https://play.google.com/store/apps/details?id=com.davi.dev.face_detect_scan"
                 target="_blank"
                 rel="noreferrer"
-                className="inline-flex items-center gap-2 px-5 py-2.5 text-sm font-medium text-black dark:text-white bg-cyan-400 hover:bg-cyan-500 rounded-lg transition-all duration-300 shadow-lg"
+                className="inline-flex items-center gap-2 px-5 py-2.5 text-sm font-medium text-black bg-cyan-400 hover:bg-cyan-500 rounded-lg transition-all duration-300 shadow-lg"
               >
                 Ver na Play Store
               </a>
+              <Link
+                to="/facedetector-mlkit/privacy-policy"
+                className="inline-flex items-center gap-2 px-5 py-2.5 text-sm font-medium text-primary dark:text-white bg-[#fafafa] dark:bg-[#27272a] border border-gray-300 dark:border-zinc-600 hover:border-cyan-400 rounded-lg transition-all duration-300 shadow-sm"
+              >
+                Política de Privacidade
+              </Link>
             </div>
           </div>
 
@@ -346,13 +182,25 @@ const FaceDetector = () => {
 
           {/* Privacy Policy Section */}
           <div className="mt-16 mb-10">
-            <h2 className="title text-center mb-2">Política de Privacidade</h2>
-            <p className="subtitle text-center mb-8">
-              Última atualização: 07 de junho de 2025
+            <h2 className="title text-center mb-2">
+              {isEn ? "Privacy Policy" : "Política de Privacidade"}
+            </h2>
+            <p className="subtitle text-center mb-2">
+              {isEn ? PRIVACY_POLICY_LAST_UPDATED.en : PRIVACY_POLICY_LAST_UPDATED.pt}
+            </p>
+            <p className="text-center mb-8">
+              <Link
+                to="/facedetector-mlkit/privacy-policy"
+                className="text-sm font-medium text-cyan-600 dark:text-cyan-400 hover:underline"
+              >
+                {isEn
+                  ? "Open dedicated Privacy Policy page →"
+                  : "Abrir página dedicada da Política de Privacidade →"}
+              </Link>
             </p>
 
             <div className="max-w-3xl mx-auto space-y-8">
-              {privacyPolicySections.map((section) => (
+              {privacySections.map((section) => (
                 <div
                   key={section.title}
                   className="p-6 rounded-xl bg-[#fafafa] dark:bg-[#27272a] border border-gray-200 dark:border-zinc-700"
@@ -365,9 +213,7 @@ const FaceDetector = () => {
               ))}
 
               <div className="p-5 rounded-xl border border-cyan-300 dark:border-cyan-700 bg-cyan-50 dark:bg-cyan-900/20 text-center text-sm text-cyan-800 dark:text-cyan-200 italic">
-                Este aplicativo foi desenvolvido com foco em privacidade. Nenhum
-                dado facial ou imagem sai do seu dispositivo sem sua autorização
-                explícita.
+                {isEn ? PRIVACY_POLICY_SUMMARY.en : PRIVACY_POLICY_SUMMARY.pt}
               </div>
             </div>
           </div>
