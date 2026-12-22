@@ -121,8 +121,8 @@
             "description": "Face Detector DF MLKit: app Android e iOS de detecção facial em tempo real com Google ML Kit, processando tudo no próprio dispositivo."
         },
         "facedetectorPrivacy": {
-            "title": "Política de Privacidade - Face Detector DF MLKit",
-            "description": "Política de privacidade do aplicativo Face Detector DF MLKit (Face Detect Scan) para Android e iOS."
+            "title": "Política de Privacidade - Face Detector - DF MLKIT",
+            "description": "Política de privacidade do aplicativo Face Detector - DF MLKIT para Android e iOS."
         },
         "notfound": {
             "title": "Página não encontrada | Davi Gomes Florencio",
