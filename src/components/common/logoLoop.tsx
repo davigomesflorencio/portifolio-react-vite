@@ -371,7 +371,7 @@ export const LogoLoop = React.memo<LogoLoopProps>(
     }, [effectiveHoverSpeed]);
 
     const renderLogoItem = useCallback(
-      (item: LogoItem, key: React.Key) => {
+      (item: LogoItem, key: React.Key, isHiddenCopy = false) => {
         if (renderItem) {
           return (
             <li
@@ -441,6 +441,7 @@ export const LogoLoop = React.memo<LogoLoopProps>(
             )}
             href={item.href}
             aria-label={itemAriaLabel || "logo link"}
+            tabIndex={isHiddenCopy ? -1 : undefined}
             target="_blank"
             rel="noreferrer noopener"
           >
@@ -477,10 +478,11 @@ export const LogoLoop = React.memo<LogoLoopProps>(
             key={`copy-${copyIndex}`}
             role="list"
             aria-hidden={copyIndex > 0}
+            inert={copyIndex > 0 ? true : undefined}
             ref={copyIndex === 0 ? seqRef : undefined}
           >
             {logos.map((item, itemIndex) =>
-              renderLogoItem(item, `${copyIndex}-${itemIndex}`),
+              renderLogoItem(item, `${copyIndex}-${itemIndex}`, copyIndex > 0),
             )}
           </ul>
         )),
