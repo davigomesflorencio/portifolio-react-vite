@@ -24,6 +24,7 @@ const SudokuPowerPrivacy = lazy(() => import("./pages/sudokupowerPrivacy"));
 const Acordai = lazy(() => import("./pages/acordai"));
 const AcordaiPrivacy = lazy(() => import("./pages/acordaiPrivacy"));
 const ScannerMLKit = lazy(() => import("./pages/scannermlkit"));
+const ScannerMLKitPrivacy = lazy(() => import("./pages/scannermlkitPrivacy"));
 const FaceDetector = lazy(() => import("./pages/facedetector"));
 const FaceDetectorPrivacy = lazy(() => import("./pages/facedetectorPrivacy"));
 
@@ -71,6 +72,7 @@ export default function App() {
           <Route path="/acordai" element={<Acordai />} />
           <Route path="/acordai/privacy-policy" element={<AcordaiPrivacy />} />
           <Route path="/scanner-mlkit" element={<ScannerMLKit />} />
+          <Route path="/scanner-mlkit/privacy-policy" element={<ScannerMLKitPrivacy />} />
           <Route path="/facedetector-mlkit" element={<FaceDetector />} />
           <Route path="/facedetector-mlkit/privacy-policy" element={<FaceDetectorPrivacy />} />
           <Route path="*" element={<Notfound />} />

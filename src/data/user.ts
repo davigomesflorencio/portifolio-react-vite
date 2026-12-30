@@ -348,12 +348,11 @@ const INFO = {
     {
       title: "scanner_gnix_mlkit",
       description:
-        "Scanner de documentos avançado usando Google ML Kit para detecção de bordas e OCR em tempo real.",
+        "Suíte completa de digitalização de documentos, leitor de QR Code e ferramentas de PDF (mesclar, dividir, comprimir, proteger, assinar e marca d'água) em Kotlin, Jetpack Compose e Google ML Kit.",
       logo: "https://cdn.jsdelivr.net/npm/programming-languages-logos/src/kotlin/kotlin.png",
       linkText: "View Project",
       link: "https://github.com/davigomesflorencio/scanner_gnix_mlkit",
-      linkImage:
-        "https://github.com/davigomesflorencio/scanner_gnix_mlkit/raw/main/screenshots/panel.jpeg",
+      linkImage: "/scannermlkit/banner.webp",
     },
 
     {
@@ -780,13 +779,13 @@ const INFO = {
       metrics: "OCR | Google ML Kit",
     },
     {
-      title: "Scanner MLKIT",
+      title: "Scanner MLKit",
       description:
-        "Crie PDFS a partir de imagens em tempo real com facilidade usando esta ferramenta baseada no Google ML Kit.",
+        "Suíte completa de scanner de documentos, leitor de QR Code e ferramentas de PDF (mesclar, dividir, proteger, comprimir, assinar e marca d'água) com Google ML Kit e Jetpack Compose.",
       logo: "/scannermlkit/icon.webp",
       linkText: "Ver na Play Store",
       link: "https://play.google.com/store/apps/details?id=com.davi.dev.scannermlkit",
-      metrics: "OCR | Google ML Kit",
+      metrics: "PDF Toolkit | Google ML Kit",
       detailsLink: "/scanner-mlkit",
     },
     {

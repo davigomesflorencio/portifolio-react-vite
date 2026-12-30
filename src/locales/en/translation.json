@@ -113,8 +113,12 @@
             "description": "Privacy policy of Acordaí, an alarm clock for Wear OS watches."
         },
         "scanner": {
-            "title": "Scanner MLKIT | Document scanner for Android",
-            "description": "Scanner MLKIT: Android app to scan, enhance and export documents as PDF using the Google ML Kit Document Scanner."
+            "title": "Scanner MLKit | Document scanner and PDF toolkit for Android",
+            "description": "Scanner MLKit: Android app built with Google ML Kit and Jetpack Compose to scan documents, read QR codes, and merge, split, protect, compress, and sign PDFs."
+        },
+        "scannerPrivacy": {
+            "title": "Privacy Policy - Scanner MLKit",
+            "description": "Privacy policy of the Scanner MLKit Android application."
         },
         "facedetector": {
             "title": "Face Detector DF MLKit | Face detection for Android and iOS",
