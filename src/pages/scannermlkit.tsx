@@ -1,221 +1,72 @@
 import React, { useEffect } from "react";
+import { Link } from "react-router-dom";
 import { useTranslation } from "react-i18next";
 import useSeo from "../components/common/useSeo";
 import NavBar from "../components/common/navBar";
 import Footer from "../components/common/fotter";
 import Particles from "../components/common/particles";
 import GradientText from "../components/common/gradientText";
-
-const privacyPolicySections = [
-  {
-    title: "1. Coleta e Processamento de Dados",
-    content: (
-      <>
-        <p className="mb-2">
-          O aplicativo utiliza o <strong>Google ML Kit Document Scanner</strong>{" "}
-          para realizar a digitalização de documentos. É importante destacar
-          que:
-        </p>
-        <ul className="list-disc list-inside space-y-1">
-          <li>
-            <strong>Processamento Local:</strong> Todo o processamento de imagem
-            para detecção de documentos, corte e aprimoramento é feito
-            localmente no seu dispositivo. As imagens não são enviadas para
-            servidores externos para fins de processamento.
-          </li>
-          <li>
-            <strong>Imagens e Galeria:</strong> O aplicativo solicita acesso à
-            câmera e à galeria de fotos apenas para permitir que você capture
-            novos documentos ou importe arquivos existentes para conversão.
-          </li>
-          <li>
-            <strong>Arquivos PDF:</strong> O aplicativo gera arquivos PDF com
-            nomes exclusivos. Esses arquivos são armazenados no armazenamento
-            interno do seu dispositivo.
-          </li>
-        </ul>
-      </>
-    ),
-  },
-  {
-    title: "2. Armazenamento de Dados",
-    content: (
-      <ul className="list-disc list-inside space-y-1">
-        <li>Não mantemos um banco de dados em nuvem com seus documentos.</li>
-        <li>Os documentos digitalizados são salvos diretamente no seu dispositivo.</li>
-        <li>
-          Se você excluir o aplicativo, os arquivos armazenados na pasta
-          privada do app poderão ser removidos (dependendo das configurações do
-          seu sistema operacional).
-        </li>
-      </ul>
-    ),
-  },
-  {
-    title: "3. Serviços de Terceiros",
-    content: (
-      <>
-        <p className="mb-3">
-          Nosso aplicativo utiliza os seguintes serviços de terceiros:
-        </p>
-        <div className="overflow-x-auto">
-          <table className="w-full text-sm border-collapse">
-            <thead>
-              <tr className="bg-gray-100 dark:bg-zinc-800">
-                <th className="border border-gray-300 dark:border-zinc-600 px-3 py-2 text-left">
-                  Serviço
-                </th>
-                <th className="border border-gray-300 dark:border-zinc-600 px-3 py-2 text-left">
-                  Uso
-                </th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr>
-                <td className="border border-gray-300 dark:border-zinc-600 px-3 py-2">
-                  Google ML Kit
-                </td>
-                <td className="border border-gray-300 dark:border-zinc-600 px-3 py-2">
-                  Funcionalidade de scanner. O processamento ocorre on-device,
-                  mas o Google pode coletar métricas de desempenho e diagnóstico
-                  agregadas para melhorar o serviço.
-                </td>
-              </tr>
-              <tr>
-                <td className="border border-gray-300 dark:border-zinc-600 px-3 py-2">
-                  Visualizadores Externos
-                </td>
-                <td className="border border-gray-300 dark:border-zinc-600 px-3 py-2">
-                  Quando você utiliza a função "Visualizar", o arquivo é aberto
-                  por um aplicativo de terceiros escolhido por você (ex: Google
-                  Drive, Adobe Reader). A segurança desses dados passa a ser
-                  responsabilidade do visualizador escolhido.
-                </td>
-              </tr>
-            </tbody>
-          </table>
-        </div>
-      </>
-    ),
-  },
-  {
-    title: "4. Permissões Solicitadas",
-    content: (
-      <>
-        <p className="mb-2">
-          Para funcionar corretamente, o app solicita:
-        </p>
-        <ul className="list-disc list-inside space-y-1">
-          <li>
-            <strong>Câmera:</strong> Para capturar fotos dos documentos.
-          </li>
-          <li>
-            <strong>Armazenamento/Galeria:</strong> Para importar imagens e
-            salvar os arquivos PDF gerados.
-          </li>
-        </ul>
-      </>
-    ),
-  },
-  {
-    title: "5. Compartilhamento de Dados (Exportação)",
-    content: (
-      <>
-        <p className="mb-2">
-          O aplicativo não compartilha seus dados automaticamente. O
-          compartilhamento (Exportar) é uma ação exclusivamente iniciada pelo
-          usuário.
-        </p>
-        <p>
-          Ao exportar um PDF, você decide para qual plataforma ou contato deseja
-          enviar o documento.
-        </p>
-      </>
-    ),
-  },
-  {
-    title: "6. Seus Direitos",
-    content: (
-      <p>
-        Como os dados são armazenados localmente, você tem total controle sobre
-        eles. Você pode excluir os documentos a qualquer momento diretamente
-        pela interface do aplicativo ou pelo gerenciador de arquivos do seu
-        celular.
-      </p>
-    ),
-  },
-  {
-    title: "7. Alterações nesta Política",
-    content: (
-      <p>
-        Podemos atualizar nossa Política de Privacidade ocasionalmente.
-        Recomendamos que você revise esta página periodicamente para quaisquer
-        alterações.
-      </p>
-    ),
-  },
-  {
-    title: "Contato",
-    content: (
-      <ul className="list-disc list-inside space-y-1">
-        <li>
-          <strong>Desenvolvedor:</strong> Davi Gomes
-        </li>
-        <li>
-          <strong>E-mail:</strong>{" "}
-          <a
-            href="mailto:davigomesflorencio@gmail.com"
-            className="text-cyan-500 hover:underline"
-          >
-            davigomesflorencio@gmail.com
-          </a>
-        </li>
-      </ul>
-    ),
-  },
-];
+import {
+  getPrivacyPolicySections,
+  PRIVACY_POLICY_LAST_UPDATED,
+  PRIVACY_POLICY_SUMMARY,
+} from "../data/scannerMlkitPrivacyPolicy";
 
 const features = [
   {
     icon: "📄",
     title: "Digitalização de Documentos",
     description:
-      "Digitalize documentos com precisão usando o Google ML Kit Document Scanner.",
+      "Detecção automática de bordas, corte e filtros com o Google ML Kit Document Scanner, salvando direto em PDF no dispositivo.",
   },
   {
-    icon: "📱",
-    title: "Processamento Local",
+    icon: "📷",
+    title: "Leitor de QR Code e Códigos",
     description:
-      "Todo o processamento de imagem ocorre no seu dispositivo, sem envio para servidores externos.",
+      "Leitura em tempo real de QR Codes e códigos de barras 1D/2D pela câmera usando CameraX e ML Kit Barcode Scanning.",
   },
   {
-    icon: "🔒",
-    title: "100% Privado",
+    icon: "📑",
+    title: "Mesclar e Dividir PDFs",
     description:
-      "Seus documentos ficam no seu dispositivo. Sem banco de dados em nuvem.",
+      "Combine vários arquivos PDF em um único documento ou extraia intervalos específicos de páginas com iTextPDF.",
   },
   {
-    icon: "📂",
-    title: "Exportação em PDF",
+    icon: "🔐",
+    title: "Proteger e Comprimir PDFs",
     description:
-      "Gera arquivos PDF com nomes exclusivos, salvos no armazenamento interno do dispositivo.",
+      "Bloqueie documentos sensíveis com senha e reduza o tamanho de PDFs escolhendo entre compressão baixa, média ou alta.",
   },
   {
-    icon: "✂️",
-    title: "Corte Automático",
+    icon: "✍️",
+    title: "Assinar e Marca d'água",
     description:
-      "Detecção automática de bordas e aprimoramento de imagem para scans nítidos.",
+      "Desenhe sua assinatura na tela ou aplique marcas d'água personalizadas diretamente nos seus documentos PDF.",
   },
   {
-    icon: "📤",
-    title: "Compartilhamento Fácil",
+    icon: "🎨",
+    title: "Histórico e Material 3",
     description:
-      "Exporte e compartilhe seus PDFs para qualquer plataforma diretamente pelo app.",
+      "Organize, renomeie, imprima e compartilhe seus PDFs em uma interface Material 3 com tema claro, escuro e cores personalizáveis.",
   },
 ];
 
+const screenshots: [string, string][] = [
+  ["/scannermlkit/1.webp", "Tela inicial do Scanner MLKit com atalhos e arquivos recentes"],
+  ["/scannermlkit/2.webp", "Todas as ferramentas de PDF e scanner em um só app"],
+  ["/scannermlkit/3.webp", "Mesclar vários arquivos PDF em um único documento"],
+  ["/scannermlkit/4.webp", "Dividir PDF selecionando um intervalo de páginas"],
+  ["/scannermlkit/5.webp", "Proteger PDF com senha para compartilhamento seguro"],
+  ["/scannermlkit/6.webp", "Comprimir PDF com níveis baixo, médio e alto"],
+  ["/scannermlkit/7.webp", "Histórico organizado de digitalizações e PDFs gerados"],
+  ["/scannermlkit/8.webp", "Tema escuro e personalização de cores com Material You"],
+];
+
 const ScannerMLKit = () => {
-  const { t } = useTranslation();
+  const { t, i18n } = useTranslation();
+  const isEn = i18n.language.startsWith("en");
+  const privacySections = getPrivacyPolicySections(i18n.language);
+
   useSeo(t("seo.scanner.title"), t("seo.scanner.description"), "/scanner-mlkit");
   useEffect(() => {
     window.scrollTo(0, 0);
@@ -249,10 +100,10 @@ const ScannerMLKit = () => {
         <div className="content-wrapper">
           {/* Hero Section */}
           <div className="flex flex-col items-center text-center pt-[120px] gap-6">
-            <div className="flex items-center justify-center w-24 h-24 bg-[#fafafa] dark:bg-[#27272a] rounded-2xl shadow-lg">
+            <div className="flex items-center justify-center w-24 h-24 bg-[#fafafa] dark:bg-[#27272a] rounded-2xl shadow-lg overflow-hidden">
               <img
                 src="/scannermlkit/icon.webp"
-                alt="Ícone do app Scanner MLKIT"
+                alt="Ícone do app Scanner MLKit"
                 width={96}
                 height={96}
                 className="w-full h-auto object-cover rounded-2xl"
@@ -269,49 +120,84 @@ const ScannerMLKit = () => {
                 showBorder={false}
                 className="custom-class"
               >
-                Scanner MLKIT
+                Scanner MLKit
               </GradientText>
             </h1>
 
             <p className="subtitle max-w-2xl">
-              Aplicativo Android de digitalização de documentos utilizando o{" "}
-              <strong>Google ML Kit Document Scanner</strong>. Digitalize,
-              aprimore e exporte seus documentos em PDF diretamente do seu
-              dispositivo.
+              Suíte completa de digitalização de documentos, leitor de QR Code e
+              ferramentas de PDF para Android com{" "}
+              <strong>Google ML Kit</strong>, <strong>Jetpack Compose</strong> e{" "}
+              <strong>Material 3</strong>. Digitalize, mescle, divida, comprima,
+              proteja com senha, assine e aplique marca d&apos;água — tudo
+              on-device.
             </p>
 
-            <div className="flex flex-wrap justify-center gap-3 mt-2">
-              {["Android", "Google ML Kit", "PDF", "Document Scanner", "Kotlin"].map(
-                (tag) => (
-                  <span
-                    key={tag}
-                    className="px-3 py-1 text-xs font-medium rounded-full bg-cyan-100 dark:bg-cyan-900/30 text-cyan-700 dark:text-cyan-300 border border-cyan-300 dark:border-cyan-700"
-                  >
-                    {tag}
-                  </span>
-                )
-              )}
+            <div className="flex flex-wrap justify-center gap-3 mt-1">
+              {[
+                "Android",
+                "Kotlin",
+                "Jetpack Compose",
+                "Google ML Kit",
+                "CameraX",
+                "iTextPDF",
+                "Material 3",
+              ].map((tag) => (
+                <span
+                  key={tag}
+                  className="px-3 py-1 text-xs font-medium rounded-full bg-cyan-100 dark:bg-cyan-900/30 text-cyan-700 dark:text-cyan-300 border border-cyan-300 dark:border-cyan-700"
+                >
+                  {tag}
+                </span>
+              ))}
             </div>
+
+            <div className="flex flex-wrap justify-center gap-4 mt-2">
+              <a
+                href="https://play.google.com/store/apps/details?id=com.davi.dev.scannermlkit"
+                target="_blank"
+                rel="noreferrer"
+                className="inline-flex items-center gap-2 px-5 py-2.5 text-sm font-medium text-black bg-cyan-400 hover:bg-cyan-500 rounded-lg transition-all duration-300 shadow-lg"
+              >
+                Ver na Play Store
+              </a>
+              <a
+                href="https://github.com/davigomesflorencio/scanner_gnix_mlkit"
+                target="_blank"
+                rel="noreferrer"
+                className="inline-flex items-center gap-2 px-5 py-2.5 text-sm font-medium text-primary dark:text-white bg-[#fafafa] dark:bg-[#27272a] border border-gray-300 dark:border-zinc-600 hover:border-cyan-400 rounded-lg transition-all duration-300 shadow-sm"
+              >
+                Ver no GitHub
+              </a>
+              <Link
+                to="/scanner-mlkit/privacy-policy"
+                className="inline-flex items-center gap-2 px-5 py-2.5 text-sm font-medium text-primary dark:text-white bg-[#fafafa] dark:bg-[#27272a] border border-gray-300 dark:border-zinc-600 hover:border-cyan-400 rounded-lg transition-all duration-300 shadow-sm"
+              >
+                Política de Privacidade
+              </Link>
+            </div>
+
+            <img
+              src="/scannermlkit/banner.webp"
+              alt="Banner do Scanner MLKit: digitalizador de documentos, leitor de QR Code e ferramentas de PDF"
+              width={1600}
+              height={800}
+              className="w-full h-auto rounded-2xl shadow-lg mt-2"
+            />
           </div>
 
           {/* Screenshots Section */}
           <div className="mt-16 text-center">
             <h2 className="title text-center mb-8">Screenshots</h2>
             <div className="flex flex-wrap justify-center gap-6">
-              {[
-                "/scannermlkit/1.webp",
-                "/scannermlkit/2.webp",
-                "/scannermlkit/3.webp",
-                "/scannermlkit/4.webp",
-                "/scannermlkit/5.webp",
-              ].map((src, i) => (
+              {screenshots.map(([src, alt]) => (
                 <div
-                  key={i}
-                  className="rounded-xl overflow-hidden shadow-lg border border-gray-200 dark:border-zinc-700 max-w-[280px] w-full"
+                  key={src}
+                  className="rounded-xl overflow-hidden shadow-lg border border-gray-200 dark:border-zinc-700 max-w-[260px] w-full"
                 >
                   <img
                     src={src}
-                    alt={`Tela ${i + 1} do app Scanner MLKIT`}
+                    alt={alt}
                     width={720}
                     height={1280}
                     loading="lazy"
@@ -330,11 +216,12 @@ const ScannerMLKit = () => {
           <div className="mt-16 text-center">
             <h2 className="title text-center mb-8">Sobre o App</h2>
             <p className="subtitle text-center max-w-2xl mx-auto mb-10">
-              O Scanner MLKIT nasceu para oferecer uma solução simples e
-              eficiente de digitalização de documentos. Utilizando o poder do
-              Google ML Kit, o app detecta automaticamente bordas, aplica
-              correções e gera PDFs de alta qualidade — tudo sem sair do
-              dispositivo.
+              O Scanner MLKit evoluiu para uma suíte completa de produtividade
+              com PDFs no Android. Construído com Kotlin, Jetpack Compose,
+              Navigation 3 e Material Design 3, combina o poder do Google ML Kit
+              (Document Scanner e Barcode Scanning) com iTextPDF e PdfBox para
+              processar seus documentos localmente com privacidade e rapidez —
+              disponível em português, inglês e espanhol.
             </p>
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
               {features.map((feature) => (
@@ -354,13 +241,27 @@ const ScannerMLKit = () => {
 
           {/* Privacy Policy Section */}
           <div className="mt-16 mb-10">
-            <h2 className="title text-center mb-2">Política de Privacidade</h2>
-            <p className="subtitle text-center mb-8">
-              Última atualização: 27 de janeiro de 2026
+            <h2 className="title text-center mb-2">
+              {isEn ? "Privacy Policy" : "Política de Privacidade"}
+            </h2>
+            <p className="subtitle text-center mb-2">
+              {isEn
+                ? PRIVACY_POLICY_LAST_UPDATED.en
+                : PRIVACY_POLICY_LAST_UPDATED.pt}
+            </p>
+            <p className="text-center mb-8">
+              <Link
+                to="/scanner-mlkit/privacy-policy"
+                className="text-sm font-medium text-cyan-600 dark:text-cyan-400 hover:underline"
+              >
+                {isEn
+                  ? "Open dedicated Privacy Policy page →"
+                  : "Abrir página dedicada da Política de Privacidade →"}
+              </Link>
             </p>
 
             <div className="max-w-3xl mx-auto space-y-8">
-              {privacyPolicySections.map((section) => (
+              {privacySections.map((section) => (
                 <div
                   key={section.title}
                   className="p-6 rounded-xl bg-[#fafafa] dark:bg-[#27272a] border border-gray-200 dark:border-zinc-700"
@@ -373,9 +274,7 @@ const ScannerMLKit = () => {
               ))}
 
               <div className="p-5 rounded-xl border border-cyan-300 dark:border-cyan-700 bg-cyan-50 dark:bg-cyan-900/20 text-center text-sm text-cyan-800 dark:text-cyan-200 italic">
-                Este aplicativo foi desenvolvido com foco em privacidade. Seus
-                documentos são processados e armazenados exclusivamente no seu
-                dispositivo.
+                {isEn ? PRIVACY_POLICY_SUMMARY.en : PRIVACY_POLICY_SUMMARY.pt}
               </div>
             </div>
           </div>

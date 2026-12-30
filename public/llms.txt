@@ -22,7 +22,8 @@ Portfólio pessoal de Davi Gomes Florencio, graduado em Ciência da Computação
 - [Política de Privacidade — Sudoku Powers](https://davigomesflorencio.com.br/sudokupower/privacy-policy): política de privacidade do jogo Sudoku Powers
 - [Acordaí](https://davigomesflorencio.com.br/acordai): despertador para relógios Wear OS, feito em Kotlin com Jetpack Compose
 - [Política de Privacidade — Acordaí](https://davigomesflorencio.com.br/acordai/privacy-policy): política de privacidade do Acordaí, despertador para Wear OS
-- [Scanner MLKIT](https://davigomesflorencio.com.br/scanner-mlkit): app Android para digitalizar documentos e exportar em PDF com o Google ML Kit Document Scanner
+- [Scanner MLKit](https://davigomesflorencio.com.br/scanner-mlkit): app Android de digitalização de documentos, leitura de QR Code e ferramentas completas de PDF (mesclar, dividir, proteger, comprimir, assinar e marca d'água) com Google ML Kit e Jetpack Compose
+- [Política de Privacidade — Scanner MLKit](https://davigomesflorencio.com.br/scanner-mlkit/privacy-policy): política de privacidade do aplicativo Scanner MLKit para Android
 - [Face Detector DF MLKit](https://davigomesflorencio.com.br/facedetector-mlkit): app Android e iOS de detecção facial em tempo real com Google ML Kit, processado no próprio dispositivo
 - [Política de Privacidade — Face Detector DF MLKit](https://davigomesflorencio.com.br/facedetector-mlkit/privacy-policy): política de privacidade do Face Detector DF MLKit para Android e iOS
 

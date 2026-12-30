@@ -113,8 +113,12 @@
             "description": "Política de privacidade do Acordaí, despertador para relógios Wear OS."
         },
         "scanner": {
-            "title": "Scanner MLKIT | Digitalizador de documentos para Android",
-            "description": "Scanner MLKIT: app Android para digitalizar, aprimorar e exportar documentos em PDF usando o Google ML Kit Document Scanner."
+            "title": "Scanner MLKit | Scanner de documentos e ferramentas de PDF para Android",
+            "description": "Scanner MLKit: app Android com Google ML Kit e Jetpack Compose para digitalizar documentos, ler QR Codes e mesclar, dividir, proteger, comprimir e assinar PDFs."
+        },
+        "scannerPrivacy": {
+            "title": "Política de Privacidade - Scanner MLKit",
+            "description": "Política de privacidade do aplicativo Scanner MLKit para Android."
         },
         "facedetector": {
             "title": "Face Detector DF MLKit | Detecção facial para Android e iOS",
